@@ -1,0 +1,47 @@
+{
+  "Linear Regression (Ridge)": {
+    "best_params": {
+      "alpha": 0.01
+    },
+    "cv_metric": "ROC-AUC",
+    "cv_score": 0.7256,
+    "n_train_pairs": 367
+  },
+  "Logistic Regression": {
+    "best_params": {
+      "C": 10.0
+    },
+    "cv_metric": "ROC-AUC",
+    "cv_score": 0.7096,
+    "n_train_pairs": 367
+  },
+  "SVM (Linear)": {
+    "best_params": {
+      "C": 1.0
+    },
+    "cv_metric": "ROC-AUC",
+    "cv_score": 0.681,
+    "n_train_pairs": 367
+  },
+  "SVM (RBF Kernel)": {
+    "best_params": {
+      "C": 10.0,
+      "gamma": "scale"
+    },
+    "cv_metric": "ROC-AUC",
+    "cv_score": 0.8138,
+    "n_train_pairs": 367
+  },
+  "Neural Network (MLP)": {
+    "best_params": {
+      "hidden_layer_sizes": [
+        16,
+        8
+      ],
+      "alpha": 1.0
+    },
+    "cv_metric": "ROC-AUC",
+    "cv_score": 0.7591,
+    "n_train_pairs": 367
+  }
+}

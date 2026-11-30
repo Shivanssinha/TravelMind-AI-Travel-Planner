@@ -1,0 +1,551 @@
+query,destination_id,relevant,labeled_by
+Goa,goa,1,HUMAN_V2
+Goa,yashwantgad-fort,1,HUMAN_V2
+Goa,kelwa-beach,1,HUMAN_V2
+Goa,gowalkot,1,HUMAN_V2
+Goa,varkala,1,HUMAN_V2
+Goa,shrivardhan,1,HUMAN_V2
+Goa,padubidri-beach,1,HUMAN_V2
+Goa,tharangambadi,1,HUMAN_V2
+Goa,jaisamand-wildlife-sanctuary,0,HUMAN_V2
+Goa,north-goa,1,HUMAN_V2
+Goa,group-of-monuments-at-mahabalipuram,1,HUMAN_V2
+Goa,gopalpur,0,HUMAN_V2
+Goa,coimbatore,0,HUMAN_V2
+Hampi,nilgiri-mountain-railway,0,HUMAN_V2
+Hampi,gopalpur,0,HUMAN_V2
+Hampi,gokarna,0,HUMAN_V2
+Hampi,great-living-chola-temples,1,HUMAN_V2
+Hampi,puri,0,HUMAN_V2
+Hampi,haridwar,0,HUMAN_V2
+Hampi,amritsar,0,HUMAN_V2
+Hampi,ellora,1,HUMAN_V2
+Hampi,mahabodhi-temple,0,HUMAN_V2
+Hampi,varanasi,0,HUMAN_V2
+Hampi,bodh-gaya,0,HUMAN_V2
+Hampi,hampi,1,HUMAN_V2
+Hampi,mcleodganj,0,HUMAN_V2
+Manali,lonavala,0,HUMAN_V2
+Manali,cherrapunji,0,HUMAN_V2
+Manali,chikmagalur,0,HUMAN_V2
+Manali,sunabeda-wildlife-sanctuary,0,HUMAN_V2
+Manali,rani-ki-vav,0,HUMAN_V2
+Manali,mussoorie,1,HUMAN_V2
+Manali,mukurthi-national-park,0,HUMAN_V2
+Manali,coimbatore,0,HUMAN_V2
+Manali,padubidri-beach,0,HUMAN_V2
+Manali,ranchi,0,HUMAN_V2
+Manali,wayanad,0,HUMAN_V2
+Manali,nainital,1,HUMAN_V2
+Manali,vaishno-devi,1,HUMAN_V2
+Manali,manali,1,HUMAN_V2
+Varanasi,kufri,0,HUMAN_V2
+Varanasi,ujjain,1,HUMAN_V2
+Varanasi,deoghar,1,HUMAN_V2
+Varanasi,puri,0,HUMAN_V2
+Varanasi,bijai-garh,1,HUMAN_V2
+Varanasi,mathura,1,HUMAN_V2
+Varanasi,varanasi,1,HUMAN_V2
+Varanasi,haridwar,1,HUMAN_V2
+Varanasi,dalhousie-cantonment,0,HUMAN_V2
+Varanasi,madurai,0,HUMAN_V2
+Varanasi,tirupati,0,HUMAN_V2
+Varanasi,mahabodhi-temple,0,HUMAN_V2
+Varanasi,vrindavan,1,HUMAN_V2
+Varanasi,rishikesh,0,HUMAN_V2
+Ooty,satpura-tiger-reserve,0,HUMAN_V2
+Ooty,mawlynnong,0,HUMAN_V2
+Ooty,dehradun,0,HUMAN_V2
+Ooty,shimla,0,HUMAN_V2
+Ooty,ooty,1,HUMAN_V2
+Ooty,vaishno-devi,0,HUMAN_V2
+Ooty,mussoorie,0,HUMAN_V2
+Ooty,pahalgam,0,HUMAN_V2
+Ooty,darjeeling,0,HUMAN_V2
+Ooty,valley-of-flowers,0,HUMAN_V2
+Ooty,nainital,0,HUMAN_V2
+Ooty,kedarnath,0,HUMAN_V2
+Ooty,badrinath,0,HUMAN_V2
+Jaipur,jaipur,1,HUMAN_V2
+Jaipur,agra,1,HUMAN_V2
+Jaipur,kali-tiger-reserve,0,HUMAN_V2
+Jaipur,shrivardhan,0,HUMAN_V2
+Jaipur,gopalpur,0,HUMAN_V2
+Jaipur,vizag,0,HUMAN_V2
+Jaipur,shimla,0,HUMAN_V2
+Jaipur,udaipur,1,HUMAN_V2
+Jaipur,dalhousie-cantonment,0,HUMAN_V2
+Jaipur,gowalkot,0,HUMAN_V2
+Jaipur,darjeeling,0,HUMAN_V2
+Jaipur,yashwantgad-fort,0,HUMAN_V2
+Jaipur,goa,0,HUMAN_V2
+Jaipur,group-of-monuments-at-mahabalipuram,0,HUMAN_V2
+Rishikesh,jogimatti,0,HUMAN_V2
+Rishikesh,mcleodganj,1,HUMAN_V2
+Rishikesh,konark-beach,0,HUMAN_V2
+Rishikesh,namdapha-national-park,0,HUMAN_V2
+Rishikesh,bir-billing,1,HUMAN_V2
+Rishikesh,rishikesh,1,HUMAN_V2
+Rishikesh,group-of-monuments-at-mahabalipuram,0,HUMAN_V2
+Rishikesh,bhangarh-fort,0,HUMAN_V2
+Rishikesh,bhitarkanika,0,HUMAN_V2
+Rishikesh,varanasi,0,HUMAN_V2
+Rishikesh,gangtok,1,HUMAN_V2
+Rishikesh,mukteshwar,1,HUMAN_V2
+Rishikesh,hampi,0,HUMAN_V2
+Munnar,ghorakhal,0,HUMAN_V2
+Munnar,diggi-palace,0,HUMAN_V2
+Munnar,darjeeling,0,HUMAN_V2
+Munnar,panhala,1,HUMAN_V2
+Munnar,pahalgam,0,HUMAN_V2
+Munnar,devarayanadurga,1,HUMAN_V2
+Munnar,shimla,0,HUMAN_V2
+Munnar,munnar,1,HUMAN_V2
+Munnar,manali,0,HUMAN_V2
+Munnar,nainital,0,HUMAN_V2
+Munnar,ahivant-fort,0,HUMAN_V2
+Munnar,panchgani,1,HUMAN_V2
+Munnar,koppa,1,HUMAN_V2
+Udaipur,vijaypur,0,HUMAN_V2
+Udaipur,srinagar,1,HUMAN_V2
+Udaipur,goa,1,HUMAN_V2
+Udaipur,lalgarh-palace,0,HUMAN_V2
+Udaipur,kapu,0,HUMAN_V2
+Udaipur,udaipur,1,HUMAN_V2
+Udaipur,mount-abu,1,HUMAN_V2
+Udaipur,dalhousie,1,HUMAN_V2
+Udaipur,mahabaleshwar,1,HUMAN_V2
+Udaipur,alleppey,0,HUMAN_V2
+Udaipur,shimla,1,HUMAN_V2
+Udaipur,ooty,0,HUMAN_V2
+Udaipur,mussoorie,1,HUMAN_V2
+Darjeeling,yelagiri,0,HUMAN_V2
+Darjeeling,manali,0,HUMAN_V2
+Darjeeling,gangtok,1,HUMAN_V2
+Darjeeling,nainital,1,HUMAN_V2
+Darjeeling,shimla,0,HUMAN_V2
+Darjeeling,nagarjunsagar-srisailam-tiger-reserve,0,HUMAN_V2
+Darjeeling,panchgani,0,HUMAN_V2
+Darjeeling,dalhousie,0,HUMAN_V2
+Darjeeling,nanda-devi-and-valley-of-flowers-national-parks,1,HUMAN_V2
+Darjeeling,darjeeling,1,HUMAN_V2
+Darjeeling,ooty,0,HUMAN_V2
+Darjeeling,vaishno-devi,0,HUMAN_V2
+Darjeeling,devarayanadurga,0,HUMAN_V2
+Amritsar,somnath,0,HUMAN_V2
+Amritsar,amritsar,1,HUMAN_V2
+Amritsar,kanyakumari,0,HUMAN_V2
+Amritsar,puri,0,HUMAN_V2
+Amritsar,mathura,1,HUMAN_V2
+Amritsar,gopalaswamy-hills,0,HUMAN_V2
+Amritsar,ujjain,1,HUMAN_V2
+Amritsar,dhanaulti,0,HUMAN_V2
+Amritsar,dwaraka,0,HUMAN_V2
+Amritsar,tirupati,0,HUMAN_V2
+Amritsar,neermahal,0,HUMAN_V2
+Amritsar,great-living-chola-temples,0,HUMAN_V2
+Amritsar,haridwar,1,HUMAN_V2
+Shillong,panchgani,0,HUMAN_V2
+Shillong,kasol,0,HUMAN_V2
+Shillong,shillong,1,HUMAN_V2
+Shillong,chaukul,0,HUMAN_V2
+Shillong,cherai,0,HUMAN_V2
+Shillong,vaishno-devi,0,HUMAN_V2
+Shillong,lava,1,HUMAN_V2
+Shillong,manali,0,HUMAN_V2
+Shillong,devarayanadurga,0,HUMAN_V2
+Shillong,panhala,0,HUMAN_V2
+Shillong,historic-city-of-ahmadabad,0,HUMAN_V2
+Shillong,champawat,0,HUMAN_V2
+Shillong,koppa,0,HUMAN_V2
+Shillong,sringeri,0,HUMAN_V2
+Leh,gulmarg,1,HUMAN_V2
+Leh,manali,1,HUMAN_V2
+Leh,gangtok,0,HUMAN_V2
+Leh,mcleodganj,1,HUMAN_V2
+Leh,bissau-palace-hotel,0,HUMAN_V2
+Leh,spiti-valley,1,HUMAN_V2
+Leh,marina-beach,0,HUMAN_V2
+Leh,chitkul,1,HUMAN_V2
+Leh,lonavala,0,HUMAN_V2
+Leh,leh-ladakh,1,HUMAN_V2
+Leh,tawang,0,HUMAN_V2
+Leh,irshalgad,0,HUMAN_V2
+Leh,valley-of-flowers,1,HUMAN_V2
+Pondicherry,group-of-monuments-at-mahabalipuram,1,HUMAN_V2
+Pondicherry,gopalpur,1,HUMAN_V2
+Pondicherry,yashwantgad-fort,1,HUMAN_V2
+Pondicherry,gowalkot,1,HUMAN_V2
+Pondicherry,ratangad,0,HUMAN_V2
+Pondicherry,pondicherry,1,HUMAN_V2
+Pondicherry,fort-kochi,1,HUMAN_V2
+Pondicherry,shrivardhan,1,HUMAN_V2
+Pondicherry,mahabalipuram,1,HUMAN_V2
+Pondicherry,vizag,1,HUMAN_V2
+Pondicherry,valparai,0,HUMAN_V2
+Pondicherry,konark-beach,0,HUMAN_V2
+Pondicherry,anjaneri,0,HUMAN_V2
+quiet spiritual retreat,konark-beach,1,HUMAN_V2
+quiet spiritual retreat,haridwar,1,HUMAN_V2
+quiet spiritual retreat,tungnath,1,HUMAN_V2
+quiet spiritual retreat,toranmal,1,HUMAN_V2
+quiet spiritual retreat,rishikesh,1,HUMAN_V2
+quiet spiritual retreat,kanyakumari,1,HUMAN_V2
+quiet spiritual retreat,amritsar,0,HUMAN_V2
+quiet spiritual retreat,tawang,1,HUMAN_V2
+quiet spiritual retreat,barot,0,HUMAN_V2
+quiet spiritual retreat,puri-beach,1,HUMAN_V2
+quiet spiritual retreat,majuli,1,HUMAN_V2
+quiet spiritual retreat,chandrabhaga-beach,1,HUMAN_V2
+quiet spiritual retreat,gokarna,1,HUMAN_V2
+chilly hill station,mawlynnong,0,HUMAN_V2
+chilly hill station,vaishno-devi,0,HUMAN_V2
+chilly hill station,munnar,1,HUMAN_V2
+chilly hill station,coorg,1,HUMAN_V2
+chilly hill station,wayanad,1,HUMAN_V2
+chilly hill station,mahabaleshwar,1,HUMAN_V2
+chilly hill station,shimla,1,HUMAN_V2
+chilly hill station,khandar-fort,0,HUMAN_V2
+chilly hill station,kodaikanal,1,HUMAN_V2
+chilly hill station,ooty,1,HUMAN_V2
+chilly hill station,digha,0,HUMAN_V2
+chilly hill station,nainital,1,HUMAN_V2
+chilly hill station,mussoorie,1,HUMAN_V2
+snow mountain retreat,coorg,1,HUMAN_V2
+snow mountain retreat,leh-ladakh,1,HUMAN_V2
+snow mountain retreat,chilika,0,HUMAN_V2
+snow mountain retreat,mukurthi-national-park,0,HUMAN_V2
+snow mountain retreat,gulmarg,1,HUMAN_V2
+snow mountain retreat,lonavala,1,HUMAN_V2
+snow mountain retreat,ramappa-temple,0,HUMAN_V2
+snow mountain retreat,auli,1,HUMAN_V2
+snow mountain retreat,spiti-valley,1,HUMAN_V2
+snow mountain retreat,mcleodganj,1,HUMAN_V2
+snow mountain retreat,cherrapunji,1,HUMAN_V2
+snow mountain retreat,manali,1,HUMAN_V2
+snow mountain retreat,valley-of-flowers,1,HUMAN_V2
+peaceful nature getaway,padubidri-beach,0,HUMAN_V2
+peaceful nature getaway,valley-of-flowers,1,HUMAN_V2
+peaceful nature getaway,digha,1,HUMAN_V2
+peaceful nature getaway,chitkul,1,HUMAN_V2
+peaceful nature getaway,nilgiri-mountain-railway,0,HUMAN_V2
+peaceful nature getaway,yashwantgad-fort,0,HUMAN_V2
+peaceful nature getaway,manali,1,HUMAN_V2
+peaceful nature getaway,dzukou-valley,1,HUMAN_V2
+peaceful nature getaway,kheerganga,1,HUMAN_V2
+peaceful nature getaway,lonavala,1,HUMAN_V2
+peaceful nature getaway,agra-fort,0,HUMAN_V2
+peaceful nature getaway,gopalpur,0,HUMAN_V2
+peaceful nature getaway,athirappilly,1,HUMAN_V2
+ancient temple architecture and ruins,madurai,1,HUMAN_V2
+ancient temple architecture and ruins,haridwar,1,HUMAN_V2
+ancient temple architecture and ruins,tirupati,1,HUMAN_V2
+ancient temple architecture and ruins,amritsar,1,HUMAN_V2
+ancient temple architecture and ruins,kanyakumari,1,HUMAN_V2
+ancient temple architecture and ruins,pushkar,0,HUMAN_V2
+ancient temple architecture and ruins,taragarh-fort,1,HUMAN_V2
+ancient temple architecture and ruins,varanasi,1,HUMAN_V2
+ancient temple architecture and ruins,mathura,1,HUMAN_V2
+ancient temple architecture and ruins,group-of-monuments-at-mahabalipuram,1,HUMAN_V2
+ancient temple architecture and ruins,puri,1,HUMAN_V2
+ancient temple architecture and ruins,akola-fort,1,HUMAN_V2
+ancient temple architecture and ruins,somnath,1,HUMAN_V2
+budget beach party and water sports,fort-madhogarh,0,HUMAN_V2
+budget beach party and water sports,tharangambadi,0,HUMAN_V2
+budget beach party and water sports,jaisalmer,0,HUMAN_V2
+budget beach party and water sports,mangamaripeta,0,HUMAN_V2
+budget beach party and water sports,north-goa,1,HUMAN_V2
+budget beach party and water sports,group-of-monuments-at-mahabalipuram,0,HUMAN_V2
+budget beach party and water sports,goa,1,HUMAN_V2
+budget beach party and water sports,gopalpur,0,HUMAN_V2
+budget beach party and water sports,chilika,0,HUMAN_V2
+budget beach party and water sports,hampi,0,HUMAN_V2
+budget beach party and water sports,vizag,1,HUMAN_V2
+budget beach party and water sports,golden-beach,0,HUMAN_V2
+budget beach party and water sports,ghorakhal,0,HUMAN_V2
+wildlife tiger safari in dense forest,jim-corbett,1,HUMAN_V2
+wildlife tiger safari in dense forest,wayanad,1,HUMAN_V2
+wildlife tiger safari in dense forest,munnar,1,HUMAN_V2
+wildlife tiger safari in dense forest,cherrapunji,0,HUMAN_V2
+wildlife tiger safari in dense forest,periyar,1,HUMAN_V2
+wildlife tiger safari in dense forest,neermahal,0,HUMAN_V2
+wildlife tiger safari in dense forest,kaziranga,1,HUMAN_V2
+wildlife tiger safari in dense forest,vaishno-devi,0,HUMAN_V2
+wildlife tiger safari in dense forest,coorg,1,HUMAN_V2
+wildlife tiger safari in dense forest,ranthambore,1,HUMAN_V2
+wildlife tiger safari in dense forest,ranthambore-fort,1,HUMAN_V2
+wildlife tiger safari in dense forest,nainital-zoo,1,HUMAN_V2
+wildlife tiger safari in dense forest,narpuh-wildlife-sanctuary,1,HUMAN_V2
+desert camping star gazing sand dunes,jaisalmer,1,HUMAN_V2
+desert camping star gazing sand dunes,alappuzha-beach,1,HUMAN_V2
+desert camping star gazing sand dunes,coorg,1,HUMAN_V2
+desert camping star gazing sand dunes,goa,0,HUMAN_V2
+desert camping star gazing sand dunes,prachitgad,0,HUMAN_V2
+desert camping star gazing sand dunes,padubidri-beach,1,HUMAN_V2
+desert camping star gazing sand dunes,rishikesh,0,HUMAN_V2
+desert camping star gazing sand dunes,ziro-valley,0,HUMAN_V2
+desert camping star gazing sand dunes,hampi,0,HUMAN_V2
+desert camping star gazing sand dunes,north-goa,0,HUMAN_V2
+desert camping star gazing sand dunes,candolim,0,HUMAN_V2
+desert camping star gazing sand dunes,jodhpur,1,HUMAN_V2
+desert camping star gazing sand dunes,spiti-valley,1,HUMAN_V2
+relaxing houseboat backwaters and lagoons,munnar,0,HUMAN_V2
+relaxing houseboat backwaters and lagoons,suryalanka-beach,0,HUMAN_V2
+relaxing houseboat backwaters and lagoons,kumarakom,1,HUMAN_V2
+relaxing houseboat backwaters and lagoons,kotagiri,0,HUMAN_V2
+relaxing houseboat backwaters and lagoons,alleppey,1,HUMAN_V2
+relaxing houseboat backwaters and lagoons,auli,0,HUMAN_V2
+relaxing houseboat backwaters and lagoons,gopalpur,0,HUMAN_V2
+relaxing houseboat backwaters and lagoons,bhitarkanika,1,HUMAN_V2
+relaxing houseboat backwaters and lagoons,yashwantgad-fort,0,HUMAN_V2
+relaxing houseboat backwaters and lagoons,chilika,1,HUMAN_V2
+relaxing houseboat backwaters and lagoons,holebaagilu,1,HUMAN_V2
+relaxing houseboat backwaters and lagoons,coorg,0,HUMAN_V2
+relaxing houseboat backwaters and lagoons,dawki,1,HUMAN_V2
+remote offbeat Himalayan trek,kanha-tiger-reserve,0,HUMAN_V2
+remote offbeat Himalayan trek,munsiyari,1,HUMAN_V2
+remote offbeat Himalayan trek,chitkul,1,HUMAN_V2
+remote offbeat Himalayan trek,hampi,0,HUMAN_V2
+remote offbeat Himalayan trek,jogimatti,1,HUMAN_V2
+remote offbeat Himalayan trek,betla,0,HUMAN_V2
+remote offbeat Himalayan trek,chopta,1,HUMAN_V2
+remote offbeat Himalayan trek,dawki,0,HUMAN_V2
+remote offbeat Himalayan trek,umshiang-double-decker-root-bridge,0,HUMAN_V2
+remote offbeat Himalayan trek,bir-billing,1,HUMAN_V2
+remote offbeat Himalayan trek,tirthan-valley,1,HUMAN_V2
+remote offbeat Himalayan trek,tokalo-wildlife-sanctuary,0,HUMAN_V2
+remote offbeat Himalayan trek,mcleodganj,1,HUMAN_V2
+scenic green tea plantations with waterfalls,panchgani,1,HUMAN_V2
+scenic green tea plantations with waterfalls,pangot,0,HUMAN_V2
+scenic green tea plantations with waterfalls,koppa,1,HUMAN_V2
+scenic green tea plantations with waterfalls,mukteshwar,1,HUMAN_V2
+scenic green tea plantations with waterfalls,panhala,1,HUMAN_V2
+scenic green tea plantations with waterfalls,devarayanadurga,1,HUMAN_V2
+scenic green tea plantations with waterfalls,darjeeling,1,HUMAN_V2
+scenic green tea plantations with waterfalls,nainital,1,HUMAN_V2
+scenic green tea plantations with waterfalls,shimla,1,HUMAN_V2
+scenic green tea plantations with waterfalls,manali,1,HUMAN_V2
+scenic green tea plantations with waterfalls,caranzalem,0,HUMAN_V2
+scenic green tea plantations with waterfalls,munnar,1,HUMAN_V2
+scenic green tea plantations with waterfalls,pahalgam,1,HUMAN_V2
+historic royal forts and grand palaces,jayanti,0,HUMAN_V2
+historic royal forts and grand palaces,shimla,0,HUMAN_V2
+historic royal forts and grand palaces,jodhpur,1,HUMAN_V2
+historic royal forts and grand palaces,madurai,1,HUMAN_V2
+historic royal forts and grand palaces,mysore,1,HUMAN_V2
+historic royal forts and grand palaces,bhagwantgad,1,HUMAN_V2
+historic royal forts and grand palaces,puri,0,HUMAN_V2
+historic royal forts and grand palaces,almora,0,HUMAN_V2
+historic royal forts and grand palaces,tirupati,0,HUMAN_V2
+historic royal forts and grand palaces,goa,0,HUMAN_V2
+historic royal forts and grand palaces,udaipur,1,HUMAN_V2
+historic royal forts and grand palaces,ooty,0,HUMAN_V2
+historic royal forts and grand palaces,jaipur,1,HUMAN_V2
+romantic misty hill station honeymoon,chandigarh,0,HUMAN_V2
+romantic misty hill station honeymoon,coorg,1,HUMAN_V2
+romantic misty hill station honeymoon,shimla,1,HUMAN_V2
+romantic misty hill station honeymoon,manali,1,HUMAN_V2
+romantic misty hill station honeymoon,munnar,1,HUMAN_V2
+romantic misty hill station honeymoon,pakke-tiger-reserve,0,HUMAN_V2
+romantic misty hill station honeymoon,dalhousie,1,HUMAN_V2
+romantic misty hill station honeymoon,gulmarg,1,HUMAN_V2
+romantic misty hill station honeymoon,jaisamand-wildlife-sanctuary,0,HUMAN_V2
+romantic misty hill station honeymoon,auli,1,HUMAN_V2
+romantic misty hill station honeymoon,srinagar,1,HUMAN_V2
+romantic misty hill station honeymoon,pahalgam,1,HUMAN_V2
+romantic misty hill station honeymoon,nainital,1,HUMAN_V2
+coastal surfing and serene sunset walks,kausani,0,HUMAN_V2
+coastal surfing and serene sunset walks,alibag,1,HUMAN_V2
+coastal surfing and serene sunset walks,humayun-s-tomb,0,HUMAN_V2
+coastal surfing and serene sunset walks,mangamaripeta,1,HUMAN_V2
+coastal surfing and serene sunset walks,tharangambadi,1,HUMAN_V2
+coastal surfing and serene sunset walks,yashwantgad-fort,1,HUMAN_V2
+coastal surfing and serene sunset walks,kelwa-beach,1,HUMAN_V2
+coastal surfing and serene sunset walks,gowalkot,1,HUMAN_V2
+coastal surfing and serene sunset walks,gopalpur,1,HUMAN_V2
+coastal surfing and serene sunset walks,shrivardhan,1,HUMAN_V2
+coastal surfing and serene sunset walks,padubidri-beach,1,HUMAN_V2
+coastal surfing and serene sunset walks,golden-beach,1,HUMAN_V2
+coastal surfing and serene sunset walks,talasari-beach,1,HUMAN_V2
+"Constraints: vibes=['beach'], budget=1200, days=4, group=solo, month=1",gopalpur,1,HUMAN_V2
+"Constraints: vibes=['beach'], budget=1200, days=4, group=solo, month=1",dwaraka,0,HUMAN_V2
+"Constraints: vibes=['beach'], budget=1200, days=4, group=solo, month=1",varkala,1,HUMAN_V2
+"Constraints: vibes=['beach'], budget=1200, days=4, group=solo, month=1",somnath,0,HUMAN_V2
+"Constraints: vibes=['beach'], budget=1200, days=4, group=solo, month=1",rameshwaram,0,HUMAN_V2
+"Constraints: vibes=['beach'], budget=1200, days=4, group=solo, month=1",konark,0,HUMAN_V2
+"Constraints: vibes=['beach'], budget=1200, days=4, group=solo, month=1",chandrabhaga-beach,1,HUMAN_V2
+"Constraints: vibes=['beach'], budget=1200, days=4, group=solo, month=1",mysore,0,HUMAN_V2
+"Constraints: vibes=['beach'], budget=1200, days=4, group=solo, month=1",bhagamandala,0,HUMAN_V2
+"Constraints: vibes=['beach'], budget=1200, days=4, group=solo, month=1",kanatal,0,HUMAN_V2
+"Constraints: vibes=['beach'], budget=1200, days=4, group=solo, month=1",digha,0,HUMAN_V2
+"Constraints: vibes=['beach'], budget=1200, days=4, group=solo, month=1",puri,1,HUMAN_V2
+"Constraints: vibes=['beach'], budget=1200, days=4, group=solo, month=1",gokarna,1,HUMAN_V2
+"Constraints: vibes=['mountains'], budget=1600, days=5, group=friends, month=6",kolukkumalai,1,HUMAN_V2
+"Constraints: vibes=['mountains'], budget=1600, days=5, group=friends, month=6",barot,1,HUMAN_V2
+"Constraints: vibes=['mountains'], budget=1600, days=5, group=friends, month=6",kasol,1,HUMAN_V2
+"Constraints: vibes=['mountains'], budget=1600, days=5, group=friends, month=6",rishyap,1,HUMAN_V2
+"Constraints: vibes=['mountains'], budget=1600, days=5, group=friends, month=6",chitkul,0,HUMAN_V2
+"Constraints: vibes=['mountains'], budget=1600, days=5, group=friends, month=6",bhagwantgad,0,HUMAN_V2
+"Constraints: vibes=['mountains'], budget=1600, days=5, group=friends, month=6",yelagiri,1,HUMAN_V2
+"Constraints: vibes=['mountains'], budget=1600, days=5, group=friends, month=6",toranmal,1,HUMAN_V2
+"Constraints: vibes=['mountains'], budget=1600, days=5, group=friends, month=6",coonoor,1,HUMAN_V2
+"Constraints: vibes=['mountains'], budget=1600, days=5, group=friends, month=6",gwalior,0,HUMAN_V2
+"Constraints: vibes=['mountains'], budget=1600, days=5, group=friends, month=6",anjaneri,0,HUMAN_V2
+"Constraints: vibes=['mountains'], budget=1600, days=5, group=friends, month=6",lava,1,HUMAN_V2
+"Constraints: vibes=['mountains'], budget=1600, days=5, group=friends, month=6",chowrasta-darjeeling,1,HUMAN_V2
+"Constraints: vibes=['heritage'], budget=1100, days=2, group=solo, month=2",ujjain,1,HUMAN_V2
+"Constraints: vibes=['heritage'], budget=1100, days=2, group=solo, month=2",konark,1,HUMAN_V2
+"Constraints: vibes=['heritage'], budget=1100, days=2, group=solo, month=2",anandpur-sahib,1,HUMAN_V2
+"Constraints: vibes=['heritage'], budget=1100, days=2, group=solo, month=2",agra,1,HUMAN_V2
+"Constraints: vibes=['heritage'], budget=1100, days=2, group=solo, month=2",gwaldam,0,HUMAN_V2
+"Constraints: vibes=['heritage'], budget=1100, days=2, group=solo, month=2",mahabodhi-temple,1,HUMAN_V2
+"Constraints: vibes=['heritage'], budget=1100, days=2, group=solo, month=2",roopangarh-fort,1,HUMAN_V2
+"Constraints: vibes=['heritage'], budget=1100, days=2, group=solo, month=2",vrindavan,1,HUMAN_V2
+"Constraints: vibes=['heritage'], budget=1100, days=2, group=solo, month=2",murshidabad,1,HUMAN_V2
+"Constraints: vibes=['heritage'], budget=1100, days=2, group=solo, month=2",nalanda,1,HUMAN_V2
+"Constraints: vibes=['heritage'], budget=1100, days=2, group=solo, month=2",hampi,1,HUMAN_V2
+"Constraints: vibes=['heritage'], budget=1100, days=2, group=solo, month=2",rajgir,1,HUMAN_V2
+"Constraints: vibes=['heritage'], budget=1100, days=2, group=solo, month=2",belur-halebidu,1,HUMAN_V2
+"Constraints: vibes=['honeymoon', 'nature'], budget=5000, days=5, group=couple, month=10",pahalgam,1,HUMAN_V2
+"Constraints: vibes=['honeymoon', 'nature'], budget=5000, days=5, group=couple, month=10",neermahal,0,HUMAN_V2
+"Constraints: vibes=['honeymoon', 'nature'], budget=5000, days=5, group=couple, month=10",havelock-island,1,HUMAN_V2
+"Constraints: vibes=['honeymoon', 'nature'], budget=5000, days=5, group=couple, month=10",manali,1,HUMAN_V2
+"Constraints: vibes=['honeymoon', 'nature'], budget=5000, days=5, group=couple, month=10",south-goa,1,HUMAN_V2
+"Constraints: vibes=['honeymoon', 'nature'], budget=5000, days=5, group=couple, month=10",amarkantak,0,HUMAN_V2
+"Constraints: vibes=['honeymoon', 'nature'], budget=5000, days=5, group=couple, month=10",munnar,1,HUMAN_V2
+"Constraints: vibes=['honeymoon', 'nature'], budget=5000, days=5, group=couple, month=10",kovalam,1,HUMAN_V2
+"Constraints: vibes=['honeymoon', 'nature'], budget=5000, days=5, group=couple, month=10",kumarakom,1,HUMAN_V2
+"Constraints: vibes=['honeymoon', 'nature'], budget=5000, days=5, group=couple, month=10",kolukkumalai,0,HUMAN_V2
+"Constraints: vibes=['honeymoon', 'nature'], budget=5000, days=5, group=couple, month=10",srinagar,1,HUMAN_V2
+"Constraints: vibes=['honeymoon', 'nature'], budget=5000, days=5, group=couple, month=10",alleppey,1,HUMAN_V2
+"Constraints: vibes=['honeymoon', 'nature'], budget=5000, days=5, group=couple, month=10",coorg,1,HUMAN_V2
+"Constraints: vibes=['family', 'heritage'], budget=2500, days=4, group=family, month=12",rishikesh,0,HUMAN_V2
+"Constraints: vibes=['family', 'heritage'], budget=2500, days=4, group=family, month=12",mysore,1,HUMAN_V2
+"Constraints: vibes=['family', 'heritage'], budget=2500, days=4, group=family, month=12",alibag,0,HUMAN_V2
+"Constraints: vibes=['family', 'heritage'], budget=2500, days=4, group=family, month=12",jaipur,1,HUMAN_V2
+"Constraints: vibes=['family', 'heritage'], budget=2500, days=4, group=family, month=12",tirupati,0,HUMAN_V2
+"Constraints: vibes=['family', 'heritage'], budget=2500, days=4, group=family, month=12",jodhpur,1,HUMAN_V2
+"Constraints: vibes=['family', 'heritage'], budget=2500, days=4, group=family, month=12",ooty,1,HUMAN_V2
+"Constraints: vibes=['family', 'heritage'], budget=2500, days=4, group=family, month=12",nainital,0,HUMAN_V2
+"Constraints: vibes=['family', 'heritage'], budget=2500, days=4, group=family, month=12",madurai,1,HUMAN_V2
+"Constraints: vibes=['family', 'heritage'], budget=2500, days=4, group=family, month=12",almora,0,HUMAN_V2
+"Constraints: vibes=['family', 'heritage'], budget=2500, days=4, group=family, month=12",hyderabad,1,HUMAN_V2
+"Constraints: vibes=['family', 'heritage'], budget=2500, days=4, group=family, month=12",puri,1,HUMAN_V2
+"Constraints: vibes=['family', 'heritage'], budget=2500, days=4, group=family, month=12",haridwar,0,HUMAN_V2
+"Constraints: vibes=['adventure'], budget=1800, days=6, group=friends, month=4",bir-billing,0,HUMAN_V2
+"Constraints: vibes=['adventure'], budget=1800, days=6, group=friends, month=4",akola-fort,0,HUMAN_V2
+"Constraints: vibes=['adventure'], budget=1800, days=6, group=friends, month=4",miramar,0,HUMAN_V2
+"Constraints: vibes=['adventure'], budget=1800, days=6, group=friends, month=4",mcleodganj,1,HUMAN_V2
+"Constraints: vibes=['adventure'], budget=1800, days=6, group=friends, month=4",munsiyari,1,HUMAN_V2
+"Constraints: vibes=['adventure'], budget=1800, days=6, group=friends, month=4",yelagiri,0,HUMAN_V2
+"Constraints: vibes=['adventure'], budget=1800, days=6, group=friends, month=4",umshiang-double-decker-root-bridge,0,HUMAN_V2
+"Constraints: vibes=['adventure'], budget=1800, days=6, group=friends, month=4",bhalukpong,0,HUMAN_V2
+"Constraints: vibes=['adventure'], budget=1800, days=6, group=friends, month=4",shimla,0,HUMAN_V2
+"Constraints: vibes=['adventure'], budget=1800, days=6, group=friends, month=4",mawlynnong,0,HUMAN_V2
+"Constraints: vibes=['adventure'], budget=1800, days=6, group=friends, month=4",dawki,0,HUMAN_V2
+"Constraints: vibes=['adventure'], budget=1800, days=6, group=friends, month=4",rishikesh,0,HUMAN_V2
+"Constraints: vibes=['adventure'], budget=1800, days=6, group=friends, month=4",chopta,0,HUMAN_V2
+"Constraints: vibes=['wildlife'], budget=3500, days=3, group=family, month=11",ranthambore-fort,1,HUMAN_V2
+"Constraints: vibes=['wildlife'], budget=3500, days=3, group=family, month=11",athirappilly,1,HUMAN_V2
+"Constraints: vibes=['wildlife'], budget=3500, days=3, group=family, month=11",nainital-zoo,1,HUMAN_V2
+"Constraints: vibes=['wildlife'], budget=3500, days=3, group=family, month=11",narpuh-wildlife-sanctuary,1,HUMAN_V2
+"Constraints: vibes=['wildlife'], budget=3500, days=3, group=family, month=11",juna-mahal,0,HUMAN_V2
+"Constraints: vibes=['wildlife'], budget=3500, days=3, group=family, month=11",munnar,1,HUMAN_V2
+"Constraints: vibes=['wildlife'], budget=3500, days=3, group=family, month=11",coorg,1,HUMAN_V2
+"Constraints: vibes=['wildlife'], budget=3500, days=3, group=family, month=11",gir,1,HUMAN_V2
+"Constraints: vibes=['wildlife'], budget=3500, days=3, group=family, month=11",neermahal,0,HUMAN_V2
+"Constraints: vibes=['wildlife'], budget=3500, days=3, group=family, month=11",wayanad,1,HUMAN_V2
+"Constraints: vibes=['wildlife'], budget=3500, days=3, group=family, month=11",tadoba-andhari-tiger-reserve,1,HUMAN_V2
+"Constraints: vibes=['wildlife'], budget=3500, days=3, group=family, month=11",periyar,1,HUMAN_V2
+"Constraints: vibes=['wildlife'], budget=3500, days=3, group=family, month=11",kaziranga,1,HUMAN_V2
+"Constraints: vibes=['spiritual'], budget=1300, days=3, group=family, month=3",ghargad,0,HUMAN_V2
+"Constraints: vibes=['spiritual'], budget=1300, days=3, group=family, month=3",mahabodhi-temple,1,HUMAN_V2
+"Constraints: vibes=['spiritual'], budget=1300, days=3, group=family, month=3",deoghar,1,HUMAN_V2
+"Constraints: vibes=['spiritual'], budget=1300, days=3, group=family, month=3",haridwar,1,HUMAN_V2
+"Constraints: vibes=['spiritual'], budget=1300, days=3, group=family, month=3",nalanda,0,HUMAN_V2
+"Constraints: vibes=['spiritual'], budget=1300, days=3, group=family, month=3",ghorakhal,0,HUMAN_V2
+"Constraints: vibes=['spiritual'], budget=1300, days=3, group=family, month=3",nathdwara,0,HUMAN_V2
+"Constraints: vibes=['spiritual'], budget=1300, days=3, group=family, month=3",vrindavan,0,HUMAN_V2
+"Constraints: vibes=['spiritual'], budget=1300, days=3, group=family, month=3",rajgir,1,HUMAN_V2
+"Constraints: vibes=['spiritual'], budget=1300, days=3, group=family, month=3",tirupati,1,HUMAN_V2
+"Constraints: vibes=['spiritual'], budget=1300, days=3, group=family, month=3",anandpur-sahib,0,HUMAN_V2
+"Constraints: vibes=['spiritual'], budget=1300, days=3, group=family, month=3",kalakkad-mundanthurai-tiger-reserve,0,HUMAN_V2
+"Constraints: vibes=['spiritual'], budget=1300, days=3, group=family, month=3",ujjain,1,HUMAN_V2
+"Constraints: vibes=['mountains', 'peaceful'], budget=2000, days=7, group=solo, month=9",kasol,1,HUMAN_V2
+"Constraints: vibes=['mountains', 'peaceful'], budget=2000, days=7, group=solo, month=9",monuments-of-champaner-pavagadh-archaeological-park,0,HUMAN_V2
+"Constraints: vibes=['mountains', 'peaceful'], budget=2000, days=7, group=solo, month=9",baruva-beach,0,HUMAN_V2
+"Constraints: vibes=['mountains', 'peaceful'], budget=2000, days=7, group=solo, month=9",malpe,0,HUMAN_V2
+"Constraints: vibes=['mountains', 'peaceful'], budget=2000, days=7, group=solo, month=9",bir-billing,0,HUMAN_V2
+"Constraints: vibes=['mountains', 'peaceful'], budget=2000, days=7, group=solo, month=9",toranmal,0,HUMAN_V2
+"Constraints: vibes=['mountains', 'peaceful'], budget=2000, days=7, group=solo, month=9",munsiyari,1,HUMAN_V2
+"Constraints: vibes=['mountains', 'peaceful'], budget=2000, days=7, group=solo, month=9",vaishno-devi,0,HUMAN_V2
+"Constraints: vibes=['mountains', 'peaceful'], budget=2000, days=7, group=solo, month=9",tungnath,0,HUMAN_V2
+"Constraints: vibes=['mountains', 'peaceful'], budget=2000, days=7, group=solo, month=9",lava,0,HUMAN_V2
+"Constraints: vibes=['mountains', 'peaceful'], budget=2000, days=7, group=solo, month=9",mcleodganj,0,HUMAN_V2
+"Constraints: vibes=['mountains', 'peaceful'], budget=2000, days=7, group=solo, month=9",chitkul,0,HUMAN_V2
+"Constraints: vibes=['mountains', 'peaceful'], budget=2000, days=7, group=solo, month=9",rishyap,0,HUMAN_V2
+"Constraints: vibes=['beach', 'party'], budget=2200, days=3, group=friends, month=12",group-of-monuments-at-mahabalipuram,0,HUMAN_V2
+"Constraints: vibes=['beach', 'party'], budget=2200, days=3, group=friends, month=12",goa,1,HUMAN_V2
+"Constraints: vibes=['beach', 'party'], budget=2200, days=3, group=friends, month=12",rameshwaram,0,HUMAN_V2
+"Constraints: vibes=['beach', 'party'], budget=2200, days=3, group=friends, month=12",baruva-beach,0,HUMAN_V2
+"Constraints: vibes=['beach', 'party'], budget=2200, days=3, group=friends, month=12",dhanushkodi-beach,0,HUMAN_V2
+"Constraints: vibes=['beach', 'party'], budget=2200, days=3, group=friends, month=12",golden-beach,0,HUMAN_V2
+"Constraints: vibes=['beach', 'party'], budget=2200, days=3, group=friends, month=12",tharangambadi,0,HUMAN_V2
+"Constraints: vibes=['beach', 'party'], budget=2200, days=3, group=friends, month=12",kamandurg-fort,0,HUMAN_V2
+"Constraints: vibes=['beach', 'party'], budget=2200, days=3, group=friends, month=12",konark-beach,0,HUMAN_V2
+"Constraints: vibes=['beach', 'party'], budget=2200, days=3, group=friends, month=12",mangamaripeta,0,HUMAN_V2
+"Constraints: vibes=['beach', 'party'], budget=2200, days=3, group=friends, month=12",chandrabhaga-beach,0,HUMAN_V2
+"Constraints: vibes=['beach', 'party'], budget=2200, days=3, group=friends, month=12",gopalpur,0,HUMAN_V2
+"Constraints: vibes=['beach', 'party'], budget=2200, days=3, group=friends, month=12",sabz-burj,0,HUMAN_V2
+"Constraints: vibes=['desert', 'adventure'], budget=2800, days=3, group=friends, month=1",mukurthi-national-park,0,HUMAN_V2
+"Constraints: vibes=['desert', 'adventure'], budget=2800, days=3, group=friends, month=1",hawa-mahal,0,HUMAN_V2
+"Constraints: vibes=['desert', 'adventure'], budget=2800, days=3, group=friends, month=1",jodhpur,0,HUMAN_V2
+"Constraints: vibes=['desert', 'adventure'], budget=2800, days=3, group=friends, month=1",spiti-valley,0,HUMAN_V2
+"Constraints: vibes=['desert', 'adventure'], budget=2800, days=3, group=friends, month=1",somwarpet,0,HUMAN_V2
+"Constraints: vibes=['desert', 'adventure'], budget=2800, days=3, group=friends, month=1",lonavala,0,HUMAN_V2
+"Constraints: vibes=['desert', 'adventure'], budget=2800, days=3, group=friends, month=1",dhanushkodi-beach,0,HUMAN_V2
+"Constraints: vibes=['desert', 'adventure'], budget=2800, days=3, group=friends, month=1",hampi,0,HUMAN_V2
+"Constraints: vibes=['desert', 'adventure'], budget=2800, days=3, group=friends, month=1",jaisalmer,1,HUMAN_V2
+"Constraints: vibes=['desert', 'adventure'], budget=2800, days=3, group=friends, month=1",alappuzha-beach,0,HUMAN_V2
+"Constraints: vibes=['desert', 'adventure'], budget=2800, days=3, group=friends, month=1",padubidri-beach,0,HUMAN_V2
+"Constraints: vibes=['desert', 'adventure'], budget=2800, days=3, group=friends, month=1",goa,0,HUMAN_V2
+"Constraints: vibes=['desert', 'adventure'], budget=2800, days=3, group=friends, month=1",north-goa,0,HUMAN_V2
+"Constraints: vibes=['backwaters', 'nature'], budget=3200, days=3, group=couple, month=11",yashwantgad-fort,0,HUMAN_V2
+"Constraints: vibes=['backwaters', 'nature'], budget=3200, days=3, group=couple, month=11",pattadakal,0,HUMAN_V2
+"Constraints: vibes=['backwaters', 'nature'], budget=3200, days=3, group=couple, month=11",alleppey,1,HUMAN_V2
+"Constraints: vibes=['backwaters', 'nature'], budget=3200, days=3, group=couple, month=11",gopalpur,0,HUMAN_V2
+"Constraints: vibes=['backwaters', 'nature'], budget=3200, days=3, group=couple, month=11",coorg,0,HUMAN_V2
+"Constraints: vibes=['backwaters', 'nature'], budget=3200, days=3, group=couple, month=11",chilika,1,HUMAN_V2
+"Constraints: vibes=['backwaters', 'nature'], budget=3200, days=3, group=couple, month=11",bhitarkanika,1,HUMAN_V2
+"Constraints: vibes=['backwaters', 'nature'], budget=3200, days=3, group=couple, month=11",padubidri-beach,0,HUMAN_V2
+"Constraints: vibes=['backwaters', 'nature'], budget=3200, days=3, group=couple, month=11",holebaagilu,1,HUMAN_V2
+"Constraints: vibes=['backwaters', 'nature'], budget=3200, days=3, group=couple, month=11",munnar,0,HUMAN_V2
+"Constraints: vibes=['backwaters', 'nature'], budget=3200, days=3, group=couple, month=11",mangi-tungi,0,HUMAN_V2
+"Constraints: vibes=['backwaters', 'nature'], budget=3200, days=3, group=couple, month=11",lonavala,0,HUMAN_V2
+"Constraints: vibes=['backwaters', 'nature'], budget=3200, days=3, group=couple, month=11",dawki,1,HUMAN_V2
+"Constraints: vibes=['offbeat', 'mountains'], budget=1500, days=6, group=solo, month=5",garh-palace,0,HUMAN_V2
+"Constraints: vibes=['offbeat', 'mountains'], budget=1500, days=6, group=solo, month=5",lansdowne,0,HUMAN_V2
+"Constraints: vibes=['offbeat', 'mountains'], budget=1500, days=6, group=solo, month=5",chakrata,0,HUMAN_V2
+"Constraints: vibes=['offbeat', 'mountains'], budget=1500, days=6, group=solo, month=5",mcleodganj,1,HUMAN_V2
+"Constraints: vibes=['offbeat', 'mountains'], budget=1500, days=6, group=solo, month=5",kaldurg-fort,0,HUMAN_V2
+"Constraints: vibes=['offbeat', 'mountains'], budget=1500, days=6, group=solo, month=5",sunabeda-wildlife-sanctuary,0,HUMAN_V2
+"Constraints: vibes=['offbeat', 'mountains'], budget=1500, days=6, group=solo, month=5",chitkul,0,HUMAN_V2
+"Constraints: vibes=['offbeat', 'mountains'], budget=1500, days=6, group=solo, month=5",gagron-fort,0,HUMAN_V2
+"Constraints: vibes=['offbeat', 'mountains'], budget=1500, days=6, group=solo, month=5",kasol,1,HUMAN_V2
+"Constraints: vibes=['offbeat', 'mountains'], budget=1500, days=6, group=solo, month=5",toranmal,0,HUMAN_V2
+"Constraints: vibes=['offbeat', 'mountains'], budget=1500, days=6, group=solo, month=5",barot,0,HUMAN_V2
+"Constraints: vibes=['offbeat', 'mountains'], budget=1500, days=6, group=solo, month=5",almora,0,HUMAN_V2
+"Constraints: vibes=['offbeat', 'mountains'], budget=1500, days=6, group=solo, month=5",dirang,0,HUMAN_V2
+"Constraints: vibes=['honeymoon', 'beach'], budget=4500, days=4, group=couple, month=2",neil-island,1,HUMAN_V2
+"Constraints: vibes=['honeymoon', 'beach'], budget=4500, days=4, group=couple, month=2",alwar-fort,0,HUMAN_V2
+"Constraints: vibes=['honeymoon', 'beach'], budget=4500, days=4, group=couple, month=2",kovalam,1,HUMAN_V2
+"Constraints: vibes=['honeymoon', 'beach'], budget=4500, days=4, group=couple, month=2",munnar,0,HUMAN_V2
+"Constraints: vibes=['honeymoon', 'beach'], budget=4500, days=4, group=couple, month=2",udaipur,0,HUMAN_V2
+"Constraints: vibes=['honeymoon', 'beach'], budget=4500, days=4, group=couple, month=2",andaman,0,HUMAN_V2
+"Constraints: vibes=['honeymoon', 'beach'], budget=4500, days=4, group=couple, month=2",jiri-makru-wildlife-sanctuary,0,HUMAN_V2
+"Constraints: vibes=['honeymoon', 'beach'], budget=4500, days=4, group=couple, month=2",havelock-island,1,HUMAN_V2
+"Constraints: vibes=['honeymoon', 'beach'], budget=4500, days=4, group=couple, month=2",south-goa,1,HUMAN_V2
+"Constraints: vibes=['honeymoon', 'beach'], budget=4500, days=4, group=couple, month=2",coorg,0,HUMAN_V2
+"Constraints: vibes=['honeymoon', 'beach'], budget=4500, days=4, group=couple, month=2",alleppey,0,HUMAN_V2
+"Constraints: vibes=['honeymoon', 'beach'], budget=4500, days=4, group=couple, month=2",goa,1,HUMAN_V2
+"Constraints: vibes=['honeymoon', 'beach'], budget=4500, days=4, group=couple, month=2",nalanda,0,HUMAN_V2

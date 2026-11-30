@@ -13,12 +13,22 @@ Score = weighted sum of:
 
 Weights are tunable — kept data-driven, no LLM.
 distance weight is 0 when no GPS provided (neutral fallback 0.5).
+
+Dynamic weight mode (USE_DYNAMIC_WEIGHTS=1 or per-request flag):
+  Boosts relevant signals based on keywords in the user's query text.
+  Default is OFF — base weights are always used unless explicitly enabled.
 """
+import os
+import json
 import math
+import logging
 from datetime import datetime
+from pathlib import Path
 from typing import Optional
 
-WEIGHTS = {
+logger = logging.getLogger(__name__)
+
+DEFAULT_WEIGHTS = {
     "vibe_match":   0.27,
     "semantic":     0.22,
     "budget_fit":   0.17,
@@ -28,6 +38,82 @@ WEIGHTS = {
     "popularity":   0.07,
     "duration_fit": 0.03,
 }
+
+
+def load_weights() -> dict[str, float]:
+    """
+    Loads weights from JSON if USE_LEARNED_WEIGHTS is enabled (default: OFF).
+    Otherwise returns default hand-crafted weights.
+    """
+    use_learned = os.getenv("USE_LEARNED_WEIGHTS", "0").lower() in ("1", "true", "yes")
+    if not use_learned:
+        return dict(DEFAULT_WEIGHTS)
+
+    weights_path = os.getenv(
+        "LEARNED_WEIGHTS_PATH",
+        str(Path(__file__).parent.parent / "ml_eval" / "results" / "learned_weights.json")
+    )
+    if os.path.exists(weights_path):
+        try:
+            with open(weights_path, "r", encoding="utf-8") as f:
+                data = json.load(f)
+            weights = data.get("weights", data)
+            if all(k in weights for k in DEFAULT_WEIGHTS):
+                logger.info(f"Loaded learned weights from {weights_path}")
+                return {k: float(weights[k]) for k in DEFAULT_WEIGHTS}
+        except Exception as e:
+            logger.warning(f"Failed to load learned weights from {weights_path}: {e}")
+    return dict(DEFAULT_WEIGHTS)
+
+
+WEIGHTS = load_weights()
+
+# Global dynamic-weight switch (overridden per-request via rank_destinations flag)
+_DYNAMIC_WEIGHTS_GLOBAL = os.getenv("USE_DYNAMIC_WEIGHTS", "0").lower() in ("1", "true", "yes")
+
+
+def dynamic_weights(query_text: str, base_weights: dict) -> dict:
+    """
+    Returns a re-normalised copy of base_weights boosted by keywords
+    found in the user's free-text query.  Boosts are additive and small
+    so they nudge rather than override the hand-tuned baseline.
+
+    Triggered only when use_dynamic=True is passed to rank_destinations
+    (or USE_DYNAMIC_WEIGHTS=1 in .env).  Default is OFF.
+    """
+    w = dict(base_weights)
+    q = query_text.lower()
+
+    # Budget keywords → budget_fit matters more
+    if any(kw in q for kw in ["budget", "cheap", "affordable", "inexpensive", "low cost", "₹", "rs.", "economical"]):
+        w["budget_fit"] += 0.08
+
+    # Proximity / distance keywords → distance matters more
+    if any(kw in q for kw in ["nearby", "near", "close", "within", "driving", "short trip", "weekend"]):
+        w["distance"] += 0.08
+
+    # Vibe / experience keywords → vibe_match matters more
+    if any(kw in q for kw in ["vibe", "beach", "mountains", "adventure", "peaceful", "nature", "heritage",
+                               "wildlife", "spiritual", "offbeat", "desert", "backwaters", "honeymoon"]):
+        w["vibe_match"] += 0.06
+
+    # Season / timing keywords → season_fit matters more
+    if any(kw in q for kw in ["december", "january", "february", "march", "april", "may", "june",
+                               "july", "august", "september", "october", "november",
+                               "summer", "winter", "monsoon", "rainy", "season", "festive"]):
+        w["season_fit"] += 0.05
+
+    # Group type keywords → group_fit matters more
+    if any(kw in q for kw in ["family", "couple", "solo", "friends", "honeymoon", "kids", "group"]):
+        w["group_fit"] += 0.05
+
+    # Trip length keywords → duration_fit matters more
+    if any(kw in q for kw in ["day trip", "week", "long trip", "quick", "overnight", "days", "nights"]):
+        w["duration_fit"] += 0.04
+
+    # Normalize so weights still sum to 1.0
+    total = sum(w.values())
+    return {k: v / total for k, v in w.items()}
 
 
 def vibe_match_score(destination: dict, requested_vibes: list[str]) -> float:
@@ -166,10 +252,14 @@ def score_destination(
     semantic_score: float = 0.5,
     user_lat: Optional[float] = None,
     user_lon: Optional[float] = None,
+    weights: dict | None = None,
 ) -> dict:
     """
     Compute composite score and return score breakdown dict.
+    Uses provided weights dict (from dynamic_weights()) or falls back to global WEIGHTS.
     """
+    w = weights if weights is not None else WEIGHTS
+
     vm  = vibe_match_score(destination, vibes)
     bf  = budget_fit_score(destination, budget_per_day, days)
     gf  = group_fit_score(destination, group_type)
@@ -180,14 +270,14 @@ def score_destination(
     sem = semantic_score
 
     composite = (
-        WEIGHTS["vibe_match"]   * vm
-        + WEIGHTS["semantic"]   * sem
-        + WEIGHTS["budget_fit"] * bf
-        + WEIGHTS["group_fit"]  * gf
-        + WEIGHTS["distance"]   * ds
-        + WEIGHTS["season_fit"] * sf
-        + WEIGHTS["popularity"] * pop
-        + WEIGHTS["duration_fit"] * dur
+        w["vibe_match"]   * vm
+        + w["semantic"]   * sem
+        + w["budget_fit"] * bf
+        + w["group_fit"]  * gf
+        + w["distance"]   * ds
+        + w["season_fit"] * sf
+        + w["popularity"] * pop
+        + w["duration_fit"] * dur
     )
 
     return {
@@ -216,10 +306,29 @@ def rank_destinations(
     user_lat: Optional[float] = None,
     user_lon: Optional[float] = None,
     top_k: int = 50,
+    # --- Dynamic weight toggle ---
+    # None  → use global default (USE_DYNAMIC_WEIGHTS env var, default OFF)
+    # True  → always use dynamic weights for this request
+    # False → always use static default weights for this request
+    use_dynamic: bool | None = None,
+    query_text: str = "",
 ) -> list[dict]:
     """
     Score and sort all destinations. Returns enriched dicts with score info.
+
+    Dynamic weights:
+      When use_dynamic=True (or USE_DYNAMIC_WEIGHTS=1 in .env), the base
+      weights are nudged based on keywords in query_text before scoring.
+      Default is OFF — base weights are used as-is.
     """
+    # Decide which weights to use for this request
+    apply_dynamic = _DYNAMIC_WEIGHTS_GLOBAL if use_dynamic is None else use_dynamic
+    if apply_dynamic and query_text:
+        active_weights = dynamic_weights(query_text, WEIGHTS)
+        logger.debug("Dynamic weights applied: %s", active_weights)
+    else:
+        active_weights = WEIGHTS
+
     semantic_scores_map = semantic_scores_map or {}
     scored = []
     for dest in destinations:
@@ -227,8 +336,14 @@ def rank_destinations(
         score_info = score_destination(
             dest, vibes, budget_per_day, days, group_type,
             travel_month, sem, user_lat, user_lon,
+            weights=active_weights,
         )
-        enriched = {**dest, "score": score_info["composite"], "score_breakdown": score_info["breakdown"]}
+        enriched = {
+            **dest,
+            "score": score_info["composite"],
+            "score_breakdown": score_info["breakdown"],
+            "weights_mode": "dynamic" if (apply_dynamic and query_text) else "default",
+        }
         scored.append(enriched)
 
     scored.sort(key=lambda x: x["score"], reverse=True)

@@ -1,0 +1,551 @@
+query,destination_id,relevant,labeled_by
+Goa,goa,1,PROXY_RULES
+Goa,yashwantgad-fort,0,PROXY_RULES
+Goa,kelwa-beach,0,PROXY_RULES
+Goa,gowalkot,0,PROXY_RULES
+Goa,varkala,0,PROXY_RULES
+Goa,shrivardhan,0,PROXY_RULES
+Goa,padubidri-beach,0,PROXY_RULES
+Goa,tharangambadi,0,PROXY_RULES
+Goa,jaisamand-wildlife-sanctuary,0,PROXY_RULES
+Goa,north-goa,1,PROXY_RULES
+Goa,group-of-monuments-at-mahabalipuram,0,PROXY_RULES
+Goa,gopalpur,0,PROXY_RULES
+Goa,coimbatore,0,PROXY_RULES
+Hampi,nilgiri-mountain-railway,0,PROXY_RULES
+Hampi,gopalpur,0,PROXY_RULES
+Hampi,gokarna,0,PROXY_RULES
+Hampi,great-living-chola-temples,0,PROXY_RULES
+Hampi,puri,0,PROXY_RULES
+Hampi,haridwar,0,PROXY_RULES
+Hampi,amritsar,0,PROXY_RULES
+Hampi,ellora,0,PROXY_RULES
+Hampi,mahabodhi-temple,0,PROXY_RULES
+Hampi,varanasi,0,PROXY_RULES
+Hampi,bodh-gaya,0,PROXY_RULES
+Hampi,hampi,1,PROXY_RULES
+Hampi,mcleodganj,0,PROXY_RULES
+Manali,lonavala,0,PROXY_RULES
+Manali,cherrapunji,0,PROXY_RULES
+Manali,chikmagalur,0,PROXY_RULES
+Manali,sunabeda-wildlife-sanctuary,0,PROXY_RULES
+Manali,rani-ki-vav,0,PROXY_RULES
+Manali,mussoorie,0,PROXY_RULES
+Manali,mukurthi-national-park,0,PROXY_RULES
+Manali,coimbatore,0,PROXY_RULES
+Manali,padubidri-beach,0,PROXY_RULES
+Manali,ranchi,0,PROXY_RULES
+Manali,wayanad,0,PROXY_RULES
+Manali,nainital,0,PROXY_RULES
+Manali,vaishno-devi,0,PROXY_RULES
+Manali,manali,1,PROXY_RULES
+Varanasi,kufri,0,PROXY_RULES
+Varanasi,ujjain,0,PROXY_RULES
+Varanasi,deoghar,0,PROXY_RULES
+Varanasi,puri,0,PROXY_RULES
+Varanasi,bijai-garh,0,PROXY_RULES
+Varanasi,mathura,0,PROXY_RULES
+Varanasi,varanasi,1,PROXY_RULES
+Varanasi,haridwar,0,PROXY_RULES
+Varanasi,dalhousie-cantonment,0,PROXY_RULES
+Varanasi,madurai,0,PROXY_RULES
+Varanasi,tirupati,0,PROXY_RULES
+Varanasi,mahabodhi-temple,0,PROXY_RULES
+Varanasi,vrindavan,0,PROXY_RULES
+Varanasi,rishikesh,0,PROXY_RULES
+Ooty,satpura-tiger-reserve,0,PROXY_RULES
+Ooty,mawlynnong,0,PROXY_RULES
+Ooty,dehradun,0,PROXY_RULES
+Ooty,shimla,0,PROXY_RULES
+Ooty,ooty,1,PROXY_RULES
+Ooty,vaishno-devi,0,PROXY_RULES
+Ooty,mussoorie,0,PROXY_RULES
+Ooty,pahalgam,0,PROXY_RULES
+Ooty,darjeeling,0,PROXY_RULES
+Ooty,valley-of-flowers,0,PROXY_RULES
+Ooty,nainital,0,PROXY_RULES
+Ooty,kedarnath,0,PROXY_RULES
+Ooty,badrinath,0,PROXY_RULES
+Jaipur,jaipur,1,PROXY_RULES
+Jaipur,agra,0,PROXY_RULES
+Jaipur,kali-tiger-reserve,0,PROXY_RULES
+Jaipur,shrivardhan,0,PROXY_RULES
+Jaipur,gopalpur,0,PROXY_RULES
+Jaipur,vizag,0,PROXY_RULES
+Jaipur,shimla,0,PROXY_RULES
+Jaipur,udaipur,0,PROXY_RULES
+Jaipur,dalhousie-cantonment,0,PROXY_RULES
+Jaipur,gowalkot,0,PROXY_RULES
+Jaipur,darjeeling,0,PROXY_RULES
+Jaipur,yashwantgad-fort,0,PROXY_RULES
+Jaipur,goa,0,PROXY_RULES
+Jaipur,group-of-monuments-at-mahabalipuram,0,PROXY_RULES
+Rishikesh,jogimatti,0,PROXY_RULES
+Rishikesh,mcleodganj,0,PROXY_RULES
+Rishikesh,konark-beach,0,PROXY_RULES
+Rishikesh,namdapha-national-park,0,PROXY_RULES
+Rishikesh,bir-billing,0,PROXY_RULES
+Rishikesh,rishikesh,1,PROXY_RULES
+Rishikesh,group-of-monuments-at-mahabalipuram,0,PROXY_RULES
+Rishikesh,bhangarh-fort,0,PROXY_RULES
+Rishikesh,bhitarkanika,0,PROXY_RULES
+Rishikesh,varanasi,0,PROXY_RULES
+Rishikesh,gangtok,0,PROXY_RULES
+Rishikesh,mukteshwar,0,PROXY_RULES
+Rishikesh,hampi,0,PROXY_RULES
+Munnar,ghorakhal,0,PROXY_RULES
+Munnar,diggi-palace,0,PROXY_RULES
+Munnar,darjeeling,0,PROXY_RULES
+Munnar,panhala,0,PROXY_RULES
+Munnar,pahalgam,0,PROXY_RULES
+Munnar,devarayanadurga,0,PROXY_RULES
+Munnar,shimla,0,PROXY_RULES
+Munnar,munnar,1,PROXY_RULES
+Munnar,manali,0,PROXY_RULES
+Munnar,nainital,0,PROXY_RULES
+Munnar,ahivant-fort,0,PROXY_RULES
+Munnar,panchgani,0,PROXY_RULES
+Munnar,koppa,0,PROXY_RULES
+Udaipur,vijaypur,0,PROXY_RULES
+Udaipur,srinagar,0,PROXY_RULES
+Udaipur,goa,0,PROXY_RULES
+Udaipur,lalgarh-palace,0,PROXY_RULES
+Udaipur,kapu,0,PROXY_RULES
+Udaipur,udaipur,1,PROXY_RULES
+Udaipur,mount-abu,0,PROXY_RULES
+Udaipur,dalhousie,0,PROXY_RULES
+Udaipur,mahabaleshwar,0,PROXY_RULES
+Udaipur,alleppey,0,PROXY_RULES
+Udaipur,shimla,0,PROXY_RULES
+Udaipur,ooty,0,PROXY_RULES
+Udaipur,mussoorie,0,PROXY_RULES
+Darjeeling,yelagiri,0,PROXY_RULES
+Darjeeling,manali,0,PROXY_RULES
+Darjeeling,gangtok,0,PROXY_RULES
+Darjeeling,nainital,0,PROXY_RULES
+Darjeeling,shimla,0,PROXY_RULES
+Darjeeling,nagarjunsagar-srisailam-tiger-reserve,0,PROXY_RULES
+Darjeeling,panchgani,0,PROXY_RULES
+Darjeeling,dalhousie,0,PROXY_RULES
+Darjeeling,nanda-devi-and-valley-of-flowers-national-parks,0,PROXY_RULES
+Darjeeling,darjeeling,1,PROXY_RULES
+Darjeeling,ooty,0,PROXY_RULES
+Darjeeling,vaishno-devi,0,PROXY_RULES
+Darjeeling,devarayanadurga,0,PROXY_RULES
+Amritsar,somnath,0,PROXY_RULES
+Amritsar,amritsar,1,PROXY_RULES
+Amritsar,kanyakumari,0,PROXY_RULES
+Amritsar,puri,0,PROXY_RULES
+Amritsar,mathura,0,PROXY_RULES
+Amritsar,gopalaswamy-hills,0,PROXY_RULES
+Amritsar,ujjain,0,PROXY_RULES
+Amritsar,dhanaulti,0,PROXY_RULES
+Amritsar,dwaraka,0,PROXY_RULES
+Amritsar,tirupati,0,PROXY_RULES
+Amritsar,neermahal,0,PROXY_RULES
+Amritsar,great-living-chola-temples,0,PROXY_RULES
+Amritsar,haridwar,0,PROXY_RULES
+Shillong,panchgani,0,PROXY_RULES
+Shillong,kasol,0,PROXY_RULES
+Shillong,shillong,1,PROXY_RULES
+Shillong,chaukul,0,PROXY_RULES
+Shillong,cherai,0,PROXY_RULES
+Shillong,vaishno-devi,0,PROXY_RULES
+Shillong,lava,0,PROXY_RULES
+Shillong,manali,0,PROXY_RULES
+Shillong,devarayanadurga,0,PROXY_RULES
+Shillong,panhala,0,PROXY_RULES
+Shillong,historic-city-of-ahmadabad,0,PROXY_RULES
+Shillong,champawat,0,PROXY_RULES
+Shillong,koppa,0,PROXY_RULES
+Shillong,sringeri,0,PROXY_RULES
+Leh,gulmarg,0,PROXY_RULES
+Leh,manali,0,PROXY_RULES
+Leh,gangtok,0,PROXY_RULES
+Leh,mcleodganj,0,PROXY_RULES
+Leh,bissau-palace-hotel,0,PROXY_RULES
+Leh,spiti-valley,0,PROXY_RULES
+Leh,marina-beach,0,PROXY_RULES
+Leh,chitkul,0,PROXY_RULES
+Leh,lonavala,0,PROXY_RULES
+Leh,leh-ladakh,1,PROXY_RULES
+Leh,tawang,0,PROXY_RULES
+Leh,irshalgad,0,PROXY_RULES
+Leh,valley-of-flowers,0,PROXY_RULES
+Pondicherry,group-of-monuments-at-mahabalipuram,0,PROXY_RULES
+Pondicherry,gopalpur,0,PROXY_RULES
+Pondicherry,yashwantgad-fort,0,PROXY_RULES
+Pondicherry,gowalkot,0,PROXY_RULES
+Pondicherry,ratangad,0,PROXY_RULES
+Pondicherry,pondicherry,1,PROXY_RULES
+Pondicherry,fort-kochi,0,PROXY_RULES
+Pondicherry,shrivardhan,0,PROXY_RULES
+Pondicherry,mahabalipuram,0,PROXY_RULES
+Pondicherry,vizag,0,PROXY_RULES
+Pondicherry,valparai,0,PROXY_RULES
+Pondicherry,konark-beach,0,PROXY_RULES
+Pondicherry,anjaneri,0,PROXY_RULES
+quiet spiritual retreat,konark-beach,1,PROXY_RULES
+quiet spiritual retreat,haridwar,1,PROXY_RULES
+quiet spiritual retreat,tungnath,1,PROXY_RULES
+quiet spiritual retreat,toranmal,1,PROXY_RULES
+quiet spiritual retreat,rishikesh,1,PROXY_RULES
+quiet spiritual retreat,kanyakumari,1,PROXY_RULES
+quiet spiritual retreat,amritsar,1,PROXY_RULES
+quiet spiritual retreat,tawang,1,PROXY_RULES
+quiet spiritual retreat,barot,1,PROXY_RULES
+quiet spiritual retreat,puri-beach,1,PROXY_RULES
+quiet spiritual retreat,majuli,1,PROXY_RULES
+quiet spiritual retreat,chandrabhaga-beach,1,PROXY_RULES
+quiet spiritual retreat,gokarna,1,PROXY_RULES
+chilly hill station,mawlynnong,1,PROXY_RULES
+chilly hill station,vaishno-devi,1,PROXY_RULES
+chilly hill station,munnar,1,PROXY_RULES
+chilly hill station,coorg,1,PROXY_RULES
+chilly hill station,wayanad,1,PROXY_RULES
+chilly hill station,mahabaleshwar,1,PROXY_RULES
+chilly hill station,shimla,1,PROXY_RULES
+chilly hill station,khandar-fort,0,PROXY_RULES
+chilly hill station,kodaikanal,1,PROXY_RULES
+chilly hill station,ooty,1,PROXY_RULES
+chilly hill station,digha,0,PROXY_RULES
+chilly hill station,nainital,1,PROXY_RULES
+chilly hill station,mussoorie,1,PROXY_RULES
+snow mountain retreat,coorg,1,PROXY_RULES
+snow mountain retreat,leh-ladakh,0,PROXY_RULES
+snow mountain retreat,chilika,0,PROXY_RULES
+snow mountain retreat,mukurthi-national-park,1,PROXY_RULES
+snow mountain retreat,gulmarg,1,PROXY_RULES
+snow mountain retreat,lonavala,1,PROXY_RULES
+snow mountain retreat,ramappa-temple,0,PROXY_RULES
+snow mountain retreat,auli,1,PROXY_RULES
+snow mountain retreat,spiti-valley,0,PROXY_RULES
+snow mountain retreat,mcleodganj,0,PROXY_RULES
+snow mountain retreat,cherrapunji,1,PROXY_RULES
+snow mountain retreat,manali,0,PROXY_RULES
+snow mountain retreat,valley-of-flowers,0,PROXY_RULES
+peaceful nature getaway,padubidri-beach,0,PROXY_RULES
+peaceful nature getaway,valley-of-flowers,1,PROXY_RULES
+peaceful nature getaway,digha,0,PROXY_RULES
+peaceful nature getaway,chitkul,1,PROXY_RULES
+peaceful nature getaway,nilgiri-mountain-railway,0,PROXY_RULES
+peaceful nature getaway,yashwantgad-fort,0,PROXY_RULES
+peaceful nature getaway,manali,1,PROXY_RULES
+peaceful nature getaway,dzukou-valley,1,PROXY_RULES
+peaceful nature getaway,kheerganga,1,PROXY_RULES
+peaceful nature getaway,lonavala,1,PROXY_RULES
+peaceful nature getaway,agra-fort,0,PROXY_RULES
+peaceful nature getaway,gopalpur,0,PROXY_RULES
+peaceful nature getaway,athirappilly,1,PROXY_RULES
+ancient temple architecture and ruins,madurai,1,PROXY_RULES
+ancient temple architecture and ruins,haridwar,1,PROXY_RULES
+ancient temple architecture and ruins,tirupati,1,PROXY_RULES
+ancient temple architecture and ruins,amritsar,1,PROXY_RULES
+ancient temple architecture and ruins,kanyakumari,1,PROXY_RULES
+ancient temple architecture and ruins,pushkar,1,PROXY_RULES
+ancient temple architecture and ruins,taragarh-fort,1,PROXY_RULES
+ancient temple architecture and ruins,varanasi,1,PROXY_RULES
+ancient temple architecture and ruins,mathura,1,PROXY_RULES
+ancient temple architecture and ruins,group-of-monuments-at-mahabalipuram,1,PROXY_RULES
+ancient temple architecture and ruins,puri,1,PROXY_RULES
+ancient temple architecture and ruins,akola-fort,1,PROXY_RULES
+ancient temple architecture and ruins,somnath,1,PROXY_RULES
+budget beach party and water sports,fort-madhogarh,0,PROXY_RULES
+budget beach party and water sports,tharangambadi,1,PROXY_RULES
+budget beach party and water sports,jaisalmer,1,PROXY_RULES
+budget beach party and water sports,mangamaripeta,1,PROXY_RULES
+budget beach party and water sports,north-goa,1,PROXY_RULES
+budget beach party and water sports,group-of-monuments-at-mahabalipuram,1,PROXY_RULES
+budget beach party and water sports,goa,0,PROXY_RULES
+budget beach party and water sports,gopalpur,1,PROXY_RULES
+budget beach party and water sports,chilika,0,PROXY_RULES
+budget beach party and water sports,hampi,1,PROXY_RULES
+budget beach party and water sports,vizag,1,PROXY_RULES
+budget beach party and water sports,golden-beach,1,PROXY_RULES
+budget beach party and water sports,ghorakhal,0,PROXY_RULES
+wildlife tiger safari in dense forest,jim-corbett,1,PROXY_RULES
+wildlife tiger safari in dense forest,wayanad,1,PROXY_RULES
+wildlife tiger safari in dense forest,munnar,1,PROXY_RULES
+wildlife tiger safari in dense forest,cherrapunji,1,PROXY_RULES
+wildlife tiger safari in dense forest,periyar,1,PROXY_RULES
+wildlife tiger safari in dense forest,neermahal,1,PROXY_RULES
+wildlife tiger safari in dense forest,kaziranga,1,PROXY_RULES
+wildlife tiger safari in dense forest,vaishno-devi,0,PROXY_RULES
+wildlife tiger safari in dense forest,coorg,1,PROXY_RULES
+wildlife tiger safari in dense forest,ranthambore,1,PROXY_RULES
+wildlife tiger safari in dense forest,ranthambore-fort,1,PROXY_RULES
+wildlife tiger safari in dense forest,nainital-zoo,1,PROXY_RULES
+wildlife tiger safari in dense forest,narpuh-wildlife-sanctuary,1,PROXY_RULES
+desert camping star gazing sand dunes,jaisalmer,1,PROXY_RULES
+desert camping star gazing sand dunes,alappuzha-beach,1,PROXY_RULES
+desert camping star gazing sand dunes,coorg,1,PROXY_RULES
+desert camping star gazing sand dunes,goa,1,PROXY_RULES
+desert camping star gazing sand dunes,prachitgad,0,PROXY_RULES
+desert camping star gazing sand dunes,padubidri-beach,1,PROXY_RULES
+desert camping star gazing sand dunes,rishikesh,1,PROXY_RULES
+desert camping star gazing sand dunes,ziro-valley,1,PROXY_RULES
+desert camping star gazing sand dunes,hampi,1,PROXY_RULES
+desert camping star gazing sand dunes,north-goa,1,PROXY_RULES
+desert camping star gazing sand dunes,candolim,0,PROXY_RULES
+desert camping star gazing sand dunes,jodhpur,1,PROXY_RULES
+desert camping star gazing sand dunes,spiti-valley,0,PROXY_RULES
+relaxing houseboat backwaters and lagoons,munnar,1,PROXY_RULES
+relaxing houseboat backwaters and lagoons,suryalanka-beach,1,PROXY_RULES
+relaxing houseboat backwaters and lagoons,kumarakom,1,PROXY_RULES
+relaxing houseboat backwaters and lagoons,kotagiri,1,PROXY_RULES
+relaxing houseboat backwaters and lagoons,alleppey,1,PROXY_RULES
+relaxing houseboat backwaters and lagoons,auli,0,PROXY_RULES
+relaxing houseboat backwaters and lagoons,gopalpur,1,PROXY_RULES
+relaxing houseboat backwaters and lagoons,bhitarkanika,1,PROXY_RULES
+relaxing houseboat backwaters and lagoons,yashwantgad-fort,1,PROXY_RULES
+relaxing houseboat backwaters and lagoons,chilika,1,PROXY_RULES
+relaxing houseboat backwaters and lagoons,holebaagilu,1,PROXY_RULES
+relaxing houseboat backwaters and lagoons,coorg,1,PROXY_RULES
+relaxing houseboat backwaters and lagoons,dawki,1,PROXY_RULES
+remote offbeat Himalayan trek,kanha-tiger-reserve,0,PROXY_RULES
+remote offbeat Himalayan trek,munsiyari,1,PROXY_RULES
+remote offbeat Himalayan trek,chitkul,1,PROXY_RULES
+remote offbeat Himalayan trek,hampi,0,PROXY_RULES
+remote offbeat Himalayan trek,jogimatti,1,PROXY_RULES
+remote offbeat Himalayan trek,betla,1,PROXY_RULES
+remote offbeat Himalayan trek,chopta,1,PROXY_RULES
+remote offbeat Himalayan trek,dawki,1,PROXY_RULES
+remote offbeat Himalayan trek,umshiang-double-decker-root-bridge,1,PROXY_RULES
+remote offbeat Himalayan trek,bir-billing,1,PROXY_RULES
+remote offbeat Himalayan trek,tirthan-valley,0,PROXY_RULES
+remote offbeat Himalayan trek,tokalo-wildlife-sanctuary,0,PROXY_RULES
+remote offbeat Himalayan trek,mcleodganj,1,PROXY_RULES
+scenic green tea plantations with waterfalls,panchgani,1,PROXY_RULES
+scenic green tea plantations with waterfalls,pangot,0,PROXY_RULES
+scenic green tea plantations with waterfalls,koppa,1,PROXY_RULES
+scenic green tea plantations with waterfalls,mukteshwar,1,PROXY_RULES
+scenic green tea plantations with waterfalls,panhala,1,PROXY_RULES
+scenic green tea plantations with waterfalls,devarayanadurga,1,PROXY_RULES
+scenic green tea plantations with waterfalls,darjeeling,1,PROXY_RULES
+scenic green tea plantations with waterfalls,nainital,1,PROXY_RULES
+scenic green tea plantations with waterfalls,shimla,1,PROXY_RULES
+scenic green tea plantations with waterfalls,manali,1,PROXY_RULES
+scenic green tea plantations with waterfalls,caranzalem,1,PROXY_RULES
+scenic green tea plantations with waterfalls,munnar,1,PROXY_RULES
+scenic green tea plantations with waterfalls,pahalgam,1,PROXY_RULES
+historic royal forts and grand palaces,jayanti,0,PROXY_RULES
+historic royal forts and grand palaces,shimla,1,PROXY_RULES
+historic royal forts and grand palaces,jodhpur,1,PROXY_RULES
+historic royal forts and grand palaces,madurai,1,PROXY_RULES
+historic royal forts and grand palaces,mysore,1,PROXY_RULES
+historic royal forts and grand palaces,bhagwantgad,1,PROXY_RULES
+historic royal forts and grand palaces,puri,1,PROXY_RULES
+historic royal forts and grand palaces,almora,0,PROXY_RULES
+historic royal forts and grand palaces,tirupati,1,PROXY_RULES
+historic royal forts and grand palaces,goa,1,PROXY_RULES
+historic royal forts and grand palaces,udaipur,1,PROXY_RULES
+historic royal forts and grand palaces,ooty,1,PROXY_RULES
+historic royal forts and grand palaces,jaipur,1,PROXY_RULES
+romantic misty hill station honeymoon,chandigarh,0,PROXY_RULES
+romantic misty hill station honeymoon,coorg,1,PROXY_RULES
+romantic misty hill station honeymoon,shimla,1,PROXY_RULES
+romantic misty hill station honeymoon,manali,1,PROXY_RULES
+romantic misty hill station honeymoon,munnar,1,PROXY_RULES
+romantic misty hill station honeymoon,pakke-tiger-reserve,0,PROXY_RULES
+romantic misty hill station honeymoon,dalhousie,1,PROXY_RULES
+romantic misty hill station honeymoon,gulmarg,1,PROXY_RULES
+romantic misty hill station honeymoon,jaisamand-wildlife-sanctuary,0,PROXY_RULES
+romantic misty hill station honeymoon,auli,1,PROXY_RULES
+romantic misty hill station honeymoon,srinagar,1,PROXY_RULES
+romantic misty hill station honeymoon,pahalgam,1,PROXY_RULES
+romantic misty hill station honeymoon,nainital,1,PROXY_RULES
+coastal surfing and serene sunset walks,kausani,1,PROXY_RULES
+coastal surfing and serene sunset walks,alibag,1,PROXY_RULES
+coastal surfing and serene sunset walks,humayun-s-tomb,0,PROXY_RULES
+coastal surfing and serene sunset walks,mangamaripeta,1,PROXY_RULES
+coastal surfing and serene sunset walks,tharangambadi,1,PROXY_RULES
+coastal surfing and serene sunset walks,yashwantgad-fort,1,PROXY_RULES
+coastal surfing and serene sunset walks,kelwa-beach,1,PROXY_RULES
+coastal surfing and serene sunset walks,gowalkot,1,PROXY_RULES
+coastal surfing and serene sunset walks,gopalpur,1,PROXY_RULES
+coastal surfing and serene sunset walks,shrivardhan,1,PROXY_RULES
+coastal surfing and serene sunset walks,padubidri-beach,1,PROXY_RULES
+coastal surfing and serene sunset walks,golden-beach,1,PROXY_RULES
+coastal surfing and serene sunset walks,talasari-beach,1,PROXY_RULES
+"Constraints: vibes=['beach'], budget=1200, days=4, group=solo, month=1",gopalpur,0,PROXY_RULES
+"Constraints: vibes=['beach'], budget=1200, days=4, group=solo, month=1",dwaraka,0,PROXY_RULES
+"Constraints: vibes=['beach'], budget=1200, days=4, group=solo, month=1",varkala,0,PROXY_RULES
+"Constraints: vibes=['beach'], budget=1200, days=4, group=solo, month=1",somnath,0,PROXY_RULES
+"Constraints: vibes=['beach'], budget=1200, days=4, group=solo, month=1",rameshwaram,1,PROXY_RULES
+"Constraints: vibes=['beach'], budget=1200, days=4, group=solo, month=1",konark,1,PROXY_RULES
+"Constraints: vibes=['beach'], budget=1200, days=4, group=solo, month=1",chandrabhaga-beach,0,PROXY_RULES
+"Constraints: vibes=['beach'], budget=1200, days=4, group=solo, month=1",mysore,0,PROXY_RULES
+"Constraints: vibes=['beach'], budget=1200, days=4, group=solo, month=1",bhagamandala,0,PROXY_RULES
+"Constraints: vibes=['beach'], budget=1200, days=4, group=solo, month=1",kanatal,0,PROXY_RULES
+"Constraints: vibes=['beach'], budget=1200, days=4, group=solo, month=1",digha,1,PROXY_RULES
+"Constraints: vibes=['beach'], budget=1200, days=4, group=solo, month=1",puri,1,PROXY_RULES
+"Constraints: vibes=['beach'], budget=1200, days=4, group=solo, month=1",gokarna,0,PROXY_RULES
+"Constraints: vibes=['mountains'], budget=1600, days=5, group=friends, month=6",kolukkumalai,1,PROXY_RULES
+"Constraints: vibes=['mountains'], budget=1600, days=5, group=friends, month=6",barot,1,PROXY_RULES
+"Constraints: vibes=['mountains'], budget=1600, days=5, group=friends, month=6",kasol,1,PROXY_RULES
+"Constraints: vibes=['mountains'], budget=1600, days=5, group=friends, month=6",rishyap,1,PROXY_RULES
+"Constraints: vibes=['mountains'], budget=1600, days=5, group=friends, month=6",chitkul,1,PROXY_RULES
+"Constraints: vibes=['mountains'], budget=1600, days=5, group=friends, month=6",bhagwantgad,0,PROXY_RULES
+"Constraints: vibes=['mountains'], budget=1600, days=5, group=friends, month=6",yelagiri,1,PROXY_RULES
+"Constraints: vibes=['mountains'], budget=1600, days=5, group=friends, month=6",toranmal,1,PROXY_RULES
+"Constraints: vibes=['mountains'], budget=1600, days=5, group=friends, month=6",coonoor,1,PROXY_RULES
+"Constraints: vibes=['mountains'], budget=1600, days=5, group=friends, month=6",gwalior,0,PROXY_RULES
+"Constraints: vibes=['mountains'], budget=1600, days=5, group=friends, month=6",anjaneri,0,PROXY_RULES
+"Constraints: vibes=['mountains'], budget=1600, days=5, group=friends, month=6",lava,1,PROXY_RULES
+"Constraints: vibes=['mountains'], budget=1600, days=5, group=friends, month=6",chowrasta-darjeeling,1,PROXY_RULES
+"Constraints: vibes=['heritage'], budget=1100, days=2, group=solo, month=2",ujjain,1,PROXY_RULES
+"Constraints: vibes=['heritage'], budget=1100, days=2, group=solo, month=2",konark,1,PROXY_RULES
+"Constraints: vibes=['heritage'], budget=1100, days=2, group=solo, month=2",anandpur-sahib,1,PROXY_RULES
+"Constraints: vibes=['heritage'], budget=1100, days=2, group=solo, month=2",agra,0,PROXY_RULES
+"Constraints: vibes=['heritage'], budget=1100, days=2, group=solo, month=2",gwaldam,0,PROXY_RULES
+"Constraints: vibes=['heritage'], budget=1100, days=2, group=solo, month=2",mahabodhi-temple,0,PROXY_RULES
+"Constraints: vibes=['heritage'], budget=1100, days=2, group=solo, month=2",roopangarh-fort,0,PROXY_RULES
+"Constraints: vibes=['heritage'], budget=1100, days=2, group=solo, month=2",vrindavan,1,PROXY_RULES
+"Constraints: vibes=['heritage'], budget=1100, days=2, group=solo, month=2",murshidabad,1,PROXY_RULES
+"Constraints: vibes=['heritage'], budget=1100, days=2, group=solo, month=2",nalanda,1,PROXY_RULES
+"Constraints: vibes=['heritage'], budget=1100, days=2, group=solo, month=2",hampi,0,PROXY_RULES
+"Constraints: vibes=['heritage'], budget=1100, days=2, group=solo, month=2",rajgir,1,PROXY_RULES
+"Constraints: vibes=['heritage'], budget=1100, days=2, group=solo, month=2",belur-halebidu,1,PROXY_RULES
+"Constraints: vibes=['honeymoon', 'nature'], budget=5000, days=5, group=couple, month=10",pahalgam,1,PROXY_RULES
+"Constraints: vibes=['honeymoon', 'nature'], budget=5000, days=5, group=couple, month=10",neermahal,1,PROXY_RULES
+"Constraints: vibes=['honeymoon', 'nature'], budget=5000, days=5, group=couple, month=10",havelock-island,1,PROXY_RULES
+"Constraints: vibes=['honeymoon', 'nature'], budget=5000, days=5, group=couple, month=10",manali,1,PROXY_RULES
+"Constraints: vibes=['honeymoon', 'nature'], budget=5000, days=5, group=couple, month=10",south-goa,1,PROXY_RULES
+"Constraints: vibes=['honeymoon', 'nature'], budget=5000, days=5, group=couple, month=10",amarkantak,1,PROXY_RULES
+"Constraints: vibes=['honeymoon', 'nature'], budget=5000, days=5, group=couple, month=10",munnar,1,PROXY_RULES
+"Constraints: vibes=['honeymoon', 'nature'], budget=5000, days=5, group=couple, month=10",kovalam,1,PROXY_RULES
+"Constraints: vibes=['honeymoon', 'nature'], budget=5000, days=5, group=couple, month=10",kumarakom,1,PROXY_RULES
+"Constraints: vibes=['honeymoon', 'nature'], budget=5000, days=5, group=couple, month=10",kolukkumalai,1,PROXY_RULES
+"Constraints: vibes=['honeymoon', 'nature'], budget=5000, days=5, group=couple, month=10",srinagar,1,PROXY_RULES
+"Constraints: vibes=['honeymoon', 'nature'], budget=5000, days=5, group=couple, month=10",alleppey,1,PROXY_RULES
+"Constraints: vibes=['honeymoon', 'nature'], budget=5000, days=5, group=couple, month=10",coorg,1,PROXY_RULES
+"Constraints: vibes=['family', 'heritage'], budget=2500, days=4, group=family, month=12",rishikesh,0,PROXY_RULES
+"Constraints: vibes=['family', 'heritage'], budget=2500, days=4, group=family, month=12",mysore,1,PROXY_RULES
+"Constraints: vibes=['family', 'heritage'], budget=2500, days=4, group=family, month=12",alibag,0,PROXY_RULES
+"Constraints: vibes=['family', 'heritage'], budget=2500, days=4, group=family, month=12",jaipur,1,PROXY_RULES
+"Constraints: vibes=['family', 'heritage'], budget=2500, days=4, group=family, month=12",tirupati,1,PROXY_RULES
+"Constraints: vibes=['family', 'heritage'], budget=2500, days=4, group=family, month=12",jodhpur,1,PROXY_RULES
+"Constraints: vibes=['family', 'heritage'], budget=2500, days=4, group=family, month=12",ooty,1,PROXY_RULES
+"Constraints: vibes=['family', 'heritage'], budget=2500, days=4, group=family, month=12",nainital,1,PROXY_RULES
+"Constraints: vibes=['family', 'heritage'], budget=2500, days=4, group=family, month=12",madurai,1,PROXY_RULES
+"Constraints: vibes=['family', 'heritage'], budget=2500, days=4, group=family, month=12",almora,1,PROXY_RULES
+"Constraints: vibes=['family', 'heritage'], budget=2500, days=4, group=family, month=12",hyderabad,1,PROXY_RULES
+"Constraints: vibes=['family', 'heritage'], budget=2500, days=4, group=family, month=12",puri,1,PROXY_RULES
+"Constraints: vibes=['family', 'heritage'], budget=2500, days=4, group=family, month=12",haridwar,1,PROXY_RULES
+"Constraints: vibes=['adventure'], budget=1800, days=6, group=friends, month=4",bir-billing,1,PROXY_RULES
+"Constraints: vibes=['adventure'], budget=1800, days=6, group=friends, month=4",akola-fort,0,PROXY_RULES
+"Constraints: vibes=['adventure'], budget=1800, days=6, group=friends, month=4",miramar,0,PROXY_RULES
+"Constraints: vibes=['adventure'], budget=1800, days=6, group=friends, month=4",mcleodganj,1,PROXY_RULES
+"Constraints: vibes=['adventure'], budget=1800, days=6, group=friends, month=4",munsiyari,1,PROXY_RULES
+"Constraints: vibes=['adventure'], budget=1800, days=6, group=friends, month=4",yelagiri,1,PROXY_RULES
+"Constraints: vibes=['adventure'], budget=1800, days=6, group=friends, month=4",umshiang-double-decker-root-bridge,1,PROXY_RULES
+"Constraints: vibes=['adventure'], budget=1800, days=6, group=friends, month=4",bhalukpong,1,PROXY_RULES
+"Constraints: vibes=['adventure'], budget=1800, days=6, group=friends, month=4",shimla,0,PROXY_RULES
+"Constraints: vibes=['adventure'], budget=1800, days=6, group=friends, month=4",mawlynnong,1,PROXY_RULES
+"Constraints: vibes=['adventure'], budget=1800, days=6, group=friends, month=4",dawki,1,PROXY_RULES
+"Constraints: vibes=['adventure'], budget=1800, days=6, group=friends, month=4",rishikesh,1,PROXY_RULES
+"Constraints: vibes=['adventure'], budget=1800, days=6, group=friends, month=4",chopta,1,PROXY_RULES
+"Constraints: vibes=['wildlife'], budget=3500, days=3, group=family, month=11",ranthambore-fort,1,PROXY_RULES
+"Constraints: vibes=['wildlife'], budget=3500, days=3, group=family, month=11",athirappilly,1,PROXY_RULES
+"Constraints: vibes=['wildlife'], budget=3500, days=3, group=family, month=11",nainital-zoo,1,PROXY_RULES
+"Constraints: vibes=['wildlife'], budget=3500, days=3, group=family, month=11",narpuh-wildlife-sanctuary,1,PROXY_RULES
+"Constraints: vibes=['wildlife'], budget=3500, days=3, group=family, month=11",juna-mahal,0,PROXY_RULES
+"Constraints: vibes=['wildlife'], budget=3500, days=3, group=family, month=11",munnar,1,PROXY_RULES
+"Constraints: vibes=['wildlife'], budget=3500, days=3, group=family, month=11",coorg,1,PROXY_RULES
+"Constraints: vibes=['wildlife'], budget=3500, days=3, group=family, month=11",gir,1,PROXY_RULES
+"Constraints: vibes=['wildlife'], budget=3500, days=3, group=family, month=11",neermahal,0,PROXY_RULES
+"Constraints: vibes=['wildlife'], budget=3500, days=3, group=family, month=11",wayanad,1,PROXY_RULES
+"Constraints: vibes=['wildlife'], budget=3500, days=3, group=family, month=11",tadoba-andhari-tiger-reserve,1,PROXY_RULES
+"Constraints: vibes=['wildlife'], budget=3500, days=3, group=family, month=11",periyar,1,PROXY_RULES
+"Constraints: vibes=['wildlife'], budget=3500, days=3, group=family, month=11",kaziranga,1,PROXY_RULES
+"Constraints: vibes=['spiritual'], budget=1300, days=3, group=family, month=3",ghargad,0,PROXY_RULES
+"Constraints: vibes=['spiritual'], budget=1300, days=3, group=family, month=3",mahabodhi-temple,1,PROXY_RULES
+"Constraints: vibes=['spiritual'], budget=1300, days=3, group=family, month=3",deoghar,1,PROXY_RULES
+"Constraints: vibes=['spiritual'], budget=1300, days=3, group=family, month=3",haridwar,1,PROXY_RULES
+"Constraints: vibes=['spiritual'], budget=1300, days=3, group=family, month=3",nalanda,1,PROXY_RULES
+"Constraints: vibes=['spiritual'], budget=1300, days=3, group=family, month=3",ghorakhal,0,PROXY_RULES
+"Constraints: vibes=['spiritual'], budget=1300, days=3, group=family, month=3",nathdwara,1,PROXY_RULES
+"Constraints: vibes=['spiritual'], budget=1300, days=3, group=family, month=3",vrindavan,1,PROXY_RULES
+"Constraints: vibes=['spiritual'], budget=1300, days=3, group=family, month=3",rajgir,1,PROXY_RULES
+"Constraints: vibes=['spiritual'], budget=1300, days=3, group=family, month=3",tirupati,1,PROXY_RULES
+"Constraints: vibes=['spiritual'], budget=1300, days=3, group=family, month=3",anandpur-sahib,1,PROXY_RULES
+"Constraints: vibes=['spiritual'], budget=1300, days=3, group=family, month=3",kalakkad-mundanthurai-tiger-reserve,0,PROXY_RULES
+"Constraints: vibes=['spiritual'], budget=1300, days=3, group=family, month=3",ujjain,1,PROXY_RULES
+"Constraints: vibes=['mountains', 'peaceful'], budget=2000, days=7, group=solo, month=9",kasol,1,PROXY_RULES
+"Constraints: vibes=['mountains', 'peaceful'], budget=2000, days=7, group=solo, month=9",monuments-of-champaner-pavagadh-archaeological-park,0,PROXY_RULES
+"Constraints: vibes=['mountains', 'peaceful'], budget=2000, days=7, group=solo, month=9",baruva-beach,0,PROXY_RULES
+"Constraints: vibes=['mountains', 'peaceful'], budget=2000, days=7, group=solo, month=9",malpe,0,PROXY_RULES
+"Constraints: vibes=['mountains', 'peaceful'], budget=2000, days=7, group=solo, month=9",bir-billing,1,PROXY_RULES
+"Constraints: vibes=['mountains', 'peaceful'], budget=2000, days=7, group=solo, month=9",toranmal,1,PROXY_RULES
+"Constraints: vibes=['mountains', 'peaceful'], budget=2000, days=7, group=solo, month=9",munsiyari,1,PROXY_RULES
+"Constraints: vibes=['mountains', 'peaceful'], budget=2000, days=7, group=solo, month=9",vaishno-devi,1,PROXY_RULES
+"Constraints: vibes=['mountains', 'peaceful'], budget=2000, days=7, group=solo, month=9",tungnath,1,PROXY_RULES
+"Constraints: vibes=['mountains', 'peaceful'], budget=2000, days=7, group=solo, month=9",lava,1,PROXY_RULES
+"Constraints: vibes=['mountains', 'peaceful'], budget=2000, days=7, group=solo, month=9",mcleodganj,1,PROXY_RULES
+"Constraints: vibes=['mountains', 'peaceful'], budget=2000, days=7, group=solo, month=9",chitkul,1,PROXY_RULES
+"Constraints: vibes=['mountains', 'peaceful'], budget=2000, days=7, group=solo, month=9",rishyap,1,PROXY_RULES
+"Constraints: vibes=['beach', 'party'], budget=2200, days=3, group=friends, month=12",group-of-monuments-at-mahabalipuram,1,PROXY_RULES
+"Constraints: vibes=['beach', 'party'], budget=2200, days=3, group=friends, month=12",goa,0,PROXY_RULES
+"Constraints: vibes=['beach', 'party'], budget=2200, days=3, group=friends, month=12",rameshwaram,1,PROXY_RULES
+"Constraints: vibes=['beach', 'party'], budget=2200, days=3, group=friends, month=12",baruva-beach,1,PROXY_RULES
+"Constraints: vibes=['beach', 'party'], budget=2200, days=3, group=friends, month=12",dhanushkodi-beach,1,PROXY_RULES
+"Constraints: vibes=['beach', 'party'], budget=2200, days=3, group=friends, month=12",golden-beach,1,PROXY_RULES
+"Constraints: vibes=['beach', 'party'], budget=2200, days=3, group=friends, month=12",tharangambadi,1,PROXY_RULES
+"Constraints: vibes=['beach', 'party'], budget=2200, days=3, group=friends, month=12",kamandurg-fort,0,PROXY_RULES
+"Constraints: vibes=['beach', 'party'], budget=2200, days=3, group=friends, month=12",konark-beach,1,PROXY_RULES
+"Constraints: vibes=['beach', 'party'], budget=2200, days=3, group=friends, month=12",mangamaripeta,1,PROXY_RULES
+"Constraints: vibes=['beach', 'party'], budget=2200, days=3, group=friends, month=12",chandrabhaga-beach,1,PROXY_RULES
+"Constraints: vibes=['beach', 'party'], budget=2200, days=3, group=friends, month=12",gopalpur,1,PROXY_RULES
+"Constraints: vibes=['beach', 'party'], budget=2200, days=3, group=friends, month=12",sabz-burj,0,PROXY_RULES
+"Constraints: vibes=['desert', 'adventure'], budget=2800, days=3, group=friends, month=1",mukurthi-national-park,0,PROXY_RULES
+"Constraints: vibes=['desert', 'adventure'], budget=2800, days=3, group=friends, month=1",hawa-mahal,1,PROXY_RULES
+"Constraints: vibes=['desert', 'adventure'], budget=2800, days=3, group=friends, month=1",jodhpur,1,PROXY_RULES
+"Constraints: vibes=['desert', 'adventure'], budget=2800, days=3, group=friends, month=1",spiti-valley,0,PROXY_RULES
+"Constraints: vibes=['desert', 'adventure'], budget=2800, days=3, group=friends, month=1",somwarpet,0,PROXY_RULES
+"Constraints: vibes=['desert', 'adventure'], budget=2800, days=3, group=friends, month=1",lonavala,1,PROXY_RULES
+"Constraints: vibes=['desert', 'adventure'], budget=2800, days=3, group=friends, month=1",dhanushkodi-beach,1,PROXY_RULES
+"Constraints: vibes=['desert', 'adventure'], budget=2800, days=3, group=friends, month=1",hampi,1,PROXY_RULES
+"Constraints: vibes=['desert', 'adventure'], budget=2800, days=3, group=friends, month=1",jaisalmer,1,PROXY_RULES
+"Constraints: vibes=['desert', 'adventure'], budget=2800, days=3, group=friends, month=1",alappuzha-beach,1,PROXY_RULES
+"Constraints: vibes=['desert', 'adventure'], budget=2800, days=3, group=friends, month=1",padubidri-beach,1,PROXY_RULES
+"Constraints: vibes=['desert', 'adventure'], budget=2800, days=3, group=friends, month=1",goa,1,PROXY_RULES
+"Constraints: vibes=['desert', 'adventure'], budget=2800, days=3, group=friends, month=1",north-goa,1,PROXY_RULES
+"Constraints: vibes=['backwaters', 'nature'], budget=3200, days=3, group=couple, month=11",yashwantgad-fort,1,PROXY_RULES
+"Constraints: vibes=['backwaters', 'nature'], budget=3200, days=3, group=couple, month=11",pattadakal,1,PROXY_RULES
+"Constraints: vibes=['backwaters', 'nature'], budget=3200, days=3, group=couple, month=11",alleppey,1,PROXY_RULES
+"Constraints: vibes=['backwaters', 'nature'], budget=3200, days=3, group=couple, month=11",gopalpur,1,PROXY_RULES
+"Constraints: vibes=['backwaters', 'nature'], budget=3200, days=3, group=couple, month=11",coorg,1,PROXY_RULES
+"Constraints: vibes=['backwaters', 'nature'], budget=3200, days=3, group=couple, month=11",chilika,1,PROXY_RULES
+"Constraints: vibes=['backwaters', 'nature'], budget=3200, days=3, group=couple, month=11",bhitarkanika,1,PROXY_RULES
+"Constraints: vibes=['backwaters', 'nature'], budget=3200, days=3, group=couple, month=11",padubidri-beach,1,PROXY_RULES
+"Constraints: vibes=['backwaters', 'nature'], budget=3200, days=3, group=couple, month=11",holebaagilu,1,PROXY_RULES
+"Constraints: vibes=['backwaters', 'nature'], budget=3200, days=3, group=couple, month=11",munnar,1,PROXY_RULES
+"Constraints: vibes=['backwaters', 'nature'], budget=3200, days=3, group=couple, month=11",mangi-tungi,0,PROXY_RULES
+"Constraints: vibes=['backwaters', 'nature'], budget=3200, days=3, group=couple, month=11",lonavala,1,PROXY_RULES
+"Constraints: vibes=['backwaters', 'nature'], budget=3200, days=3, group=couple, month=11",dawki,1,PROXY_RULES
+"Constraints: vibes=['offbeat', 'mountains'], budget=1500, days=6, group=solo, month=5",garh-palace,0,PROXY_RULES
+"Constraints: vibes=['offbeat', 'mountains'], budget=1500, days=6, group=solo, month=5",lansdowne,1,PROXY_RULES
+"Constraints: vibes=['offbeat', 'mountains'], budget=1500, days=6, group=solo, month=5",chakrata,1,PROXY_RULES
+"Constraints: vibes=['offbeat', 'mountains'], budget=1500, days=6, group=solo, month=5",mcleodganj,1,PROXY_RULES
+"Constraints: vibes=['offbeat', 'mountains'], budget=1500, days=6, group=solo, month=5",kaldurg-fort,0,PROXY_RULES
+"Constraints: vibes=['offbeat', 'mountains'], budget=1500, days=6, group=solo, month=5",sunabeda-wildlife-sanctuary,1,PROXY_RULES
+"Constraints: vibes=['offbeat', 'mountains'], budget=1500, days=6, group=solo, month=5",chitkul,1,PROXY_RULES
+"Constraints: vibes=['offbeat', 'mountains'], budget=1500, days=6, group=solo, month=5",gagron-fort,0,PROXY_RULES
+"Constraints: vibes=['offbeat', 'mountains'], budget=1500, days=6, group=solo, month=5",kasol,1,PROXY_RULES
+"Constraints: vibes=['offbeat', 'mountains'], budget=1500, days=6, group=solo, month=5",toranmal,1,PROXY_RULES
+"Constraints: vibes=['offbeat', 'mountains'], budget=1500, days=6, group=solo, month=5",barot,1,PROXY_RULES
+"Constraints: vibes=['offbeat', 'mountains'], budget=1500, days=6, group=solo, month=5",almora,1,PROXY_RULES
+"Constraints: vibes=['offbeat', 'mountains'], budget=1500, days=6, group=solo, month=5",dirang,1,PROXY_RULES
+"Constraints: vibes=['honeymoon', 'beach'], budget=4500, days=4, group=couple, month=2",neil-island,1,PROXY_RULES
+"Constraints: vibes=['honeymoon', 'beach'], budget=4500, days=4, group=couple, month=2",alwar-fort,0,PROXY_RULES
+"Constraints: vibes=['honeymoon', 'beach'], budget=4500, days=4, group=couple, month=2",kovalam,1,PROXY_RULES
+"Constraints: vibes=['honeymoon', 'beach'], budget=4500, days=4, group=couple, month=2",munnar,1,PROXY_RULES
+"Constraints: vibes=['honeymoon', 'beach'], budget=4500, days=4, group=couple, month=2",udaipur,1,PROXY_RULES
+"Constraints: vibes=['honeymoon', 'beach'], budget=4500, days=4, group=couple, month=2",andaman,1,PROXY_RULES
+"Constraints: vibes=['honeymoon', 'beach'], budget=4500, days=4, group=couple, month=2",jiri-makru-wildlife-sanctuary,0,PROXY_RULES
+"Constraints: vibes=['honeymoon', 'beach'], budget=4500, days=4, group=couple, month=2",havelock-island,1,PROXY_RULES
+"Constraints: vibes=['honeymoon', 'beach'], budget=4500, days=4, group=couple, month=2",south-goa,1,PROXY_RULES
+"Constraints: vibes=['honeymoon', 'beach'], budget=4500, days=4, group=couple, month=2",coorg,1,PROXY_RULES
+"Constraints: vibes=['honeymoon', 'beach'], budget=4500, days=4, group=couple, month=2",alleppey,1,PROXY_RULES
+"Constraints: vibes=['honeymoon', 'beach'], budget=4500, days=4, group=couple, month=2",goa,1,PROXY_RULES
+"Constraints: vibes=['honeymoon', 'beach'], budget=4500, days=4, group=couple, month=2",nalanda,0,PROXY_RULES

@@ -1,0 +1,19 @@
+{
+  "weights": {
+    "vibe_match": 0.317,
+    "semantic": 0.4117,
+    "budget_fit": 0.0307,
+    "group_fit": 0.0,
+    "distance": 0.0,
+    "season_fit": 0.0008,
+    "popularity": 0.0527,
+    "duration_fit": 0.187
+  },
+  "metadata": {
+    "best_C": 10.0,
+    "cv_roc_auc": 0.9406,
+    "n_training_samples": 367,
+    "is_proxy": false,
+    "seed": 42
+  }
+}

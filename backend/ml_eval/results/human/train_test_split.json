@@ -1,0 +1,217 @@
+{
+  "random_seed": 42,
+  "train_queries": [
+    {
+      "id": "exact_09",
+      "group": "exact",
+      "query": "Udaipur"
+    },
+    {
+      "id": "exact_13",
+      "group": "exact",
+      "query": "Leh"
+    },
+    {
+      "id": "exact_08",
+      "group": "exact",
+      "query": "Munnar"
+    },
+    {
+      "id": "exact_07",
+      "group": "exact",
+      "query": "Rishikesh"
+    },
+    {
+      "id": "exact_14",
+      "group": "exact",
+      "query": "Pondicherry"
+    },
+    {
+      "id": "exact_12",
+      "group": "exact",
+      "query": "Shillong"
+    },
+    {
+      "id": "exact_06",
+      "group": "exact",
+      "query": "Jaipur"
+    },
+    {
+      "id": "exact_03",
+      "group": "exact",
+      "query": "Manali"
+    },
+    {
+      "id": "exact_10",
+      "group": "exact",
+      "query": "Darjeeling"
+    },
+    {
+      "id": "vague_03",
+      "group": "vague",
+      "query": "snow mountain retreat"
+    },
+    {
+      "id": "vague_06",
+      "group": "vague",
+      "query": "budget beach party and water sports"
+    },
+    {
+      "id": "vague_08",
+      "group": "vague",
+      "query": "desert camping star gazing sand dunes"
+    },
+    {
+      "id": "vague_10",
+      "group": "vague",
+      "query": "remote offbeat Himalayan trek"
+    },
+    {
+      "id": "vague_07",
+      "group": "vague",
+      "query": "wildlife tiger safari in dense forest"
+    },
+    {
+      "id": "vague_12",
+      "group": "vague",
+      "query": "historic royal forts and grand palaces"
+    },
+    {
+      "id": "vague_05",
+      "group": "vague",
+      "query": "ancient temple architecture and ruins"
+    },
+    {
+      "id": "vague_13",
+      "group": "vague",
+      "query": "romantic misty hill station honeymoon"
+    },
+    {
+      "id": "vague_09",
+      "group": "vague",
+      "query": "relaxing houseboat backwaters and lagoons"
+    },
+    {
+      "id": "constr_08",
+      "group": "constrained",
+      "query": ""
+    },
+    {
+      "id": "constr_09",
+      "group": "constrained",
+      "query": ""
+    },
+    {
+      "id": "constr_04",
+      "group": "constrained",
+      "query": ""
+    },
+    {
+      "id": "constr_12",
+      "group": "constrained",
+      "query": ""
+    },
+    {
+      "id": "constr_11",
+      "group": "constrained",
+      "query": ""
+    },
+    {
+      "id": "constr_14",
+      "group": "constrained",
+      "query": ""
+    },
+    {
+      "id": "constr_02",
+      "group": "constrained",
+      "query": ""
+    },
+    {
+      "id": "constr_13",
+      "group": "constrained",
+      "query": ""
+    },
+    {
+      "id": "constr_06",
+      "group": "constrained",
+      "query": ""
+    },
+    {
+      "id": "constr_07",
+      "group": "constrained",
+      "query": ""
+    }
+  ],
+  "test_queries": [
+    {
+      "id": "exact_04",
+      "group": "exact",
+      "query": "Varanasi"
+    },
+    {
+      "id": "exact_05",
+      "group": "exact",
+      "query": "Ooty"
+    },
+    {
+      "id": "exact_01",
+      "group": "exact",
+      "query": "Goa"
+    },
+    {
+      "id": "exact_02",
+      "group": "exact",
+      "query": "Hampi"
+    },
+    {
+      "id": "exact_11",
+      "group": "exact",
+      "query": "Amritsar"
+    },
+    {
+      "id": "vague_11",
+      "group": "vague",
+      "query": "scenic green tea plantations with waterfalls"
+    },
+    {
+      "id": "vague_04",
+      "group": "vague",
+      "query": "peaceful nature getaway"
+    },
+    {
+      "id": "vague_02",
+      "group": "vague",
+      "query": "chilly hill station"
+    },
+    {
+      "id": "vague_14",
+      "group": "vague",
+      "query": "coastal surfing and serene sunset walks"
+    },
+    {
+      "id": "vague_01",
+      "group": "vague",
+      "query": "quiet spiritual retreat"
+    },
+    {
+      "id": "constr_03",
+      "group": "constrained",
+      "query": ""
+    },
+    {
+      "id": "constr_01",
+      "group": "constrained",
+      "query": ""
+    },
+    {
+      "id": "constr_05",
+      "group": "constrained",
+      "query": ""
+    },
+    {
+      "id": "constr_10",
+      "group": "constrained",
+      "query": ""
+    }
+  ]
+}

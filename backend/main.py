@@ -137,6 +137,8 @@ class SearchRequest(BaseModel):
     # P2: GPS coordinates from browser geolocation API
     user_lat: float | None = Field(default=None, description="User latitude (GPS)")
     user_lon: float | None = Field(default=None, description="User longitude (GPS)")
+    # Dynamic weight toggle: None=use server default (OFF), True=on, False=off
+    use_dynamic_weights: bool | None = Field(default=None, description="Enable query-aware dynamic weight adjustment")
 
 
 class SearchResponse(BaseModel):
@@ -307,6 +309,8 @@ def search(req: SearchRequest):
         user_lat=req.user_lat,
         user_lon=req.user_lon,
         top_k=req.top_k,
+        use_dynamic=req.use_dynamic_weights,
+        query_text=query_str or "",
     )
 
     gps_active = req.user_lat is not None and req.user_lon is not None

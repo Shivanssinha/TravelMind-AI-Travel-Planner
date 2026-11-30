@@ -16,6 +16,7 @@ Free tier: 100 queries/day. Each destination = 1 query.
 import os
 import logging
 from typing import Optional
+from datetime import datetime
 
 import httpx
 
@@ -40,9 +41,10 @@ def build_query(
     Focused on practical travel info, not generic results.
     """
     vibe_str = " ".join(vibes[:2]) if vibes else "travel"
+    year = datetime.now().year
     return (
         f"{destination_name} {state} travel guide "
-        f"{vibe_str} {days} days {group_type} tips 2025"
+        f"{vibe_str} {days} days {group_type} tips {year} entry fee ticket price"
     )
 
 
